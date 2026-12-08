@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; img-src 'self' data: blob: https://e7gear.goatcounter.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>에픽세븐 장비 연구소</title>
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/gear-planner.css">
+  <link rel="stylesheet" href="/hero-guide.css">
+  <link rel="stylesheet" href="/theme.css">
+
+  <script type="module" crossorigin src="/assets/index-B0Noy6aU.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-C0FnF6B9.js">
+  <link rel="stylesheet" crossorigin href="/assets/index-CHTJDhXd.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="에픽세븐 장비 연구소 홈"><span class="brand-mark" aria-hidden="true"><img src="/assets/brand.png" alt=""></span><span>에픽세븐 <b>장비 연구소</b></span></a>
+    <nav class="header-nav" aria-label="주요 메뉴"><a id="judge-nav" class="nav-button active" href="#equipment-title"><img src="/assets/ui/image.svg" alt="" class="ui-icon">장비 판별</a><button class="nav-button" id="roster-optimizer-toggle" type="button" aria-expanded="false" aria-controls="roster-optimizer-panel"><img src="/assets/ui/monitor.svg" alt="" class="ui-icon">영웅 자동 세팅</button><button class="nav-button" id="hero-codex-toggle" type="button" aria-expanded="false" aria-controls="hero-codex-panel"><img src="/assets/ui/clipboard.svg" alt="" class="ui-icon">영웅 도감</button><button class="nav-button" id="gear-planner-toggle" type="button" aria-expanded="false" aria-controls="gear-planner-panel"><img src="/assets/ui/trending-up.svg" alt="" class="ui-icon">목표 스펙 계산</button><button class="nav-button" id="hero-spec-toggle" hidden aria-expanded="false" aria-controls="hero-spec-panel">영웅 가중치</button><a id="history-nav" class="nav-button" href="#history-title"><img src="/assets/ui/clock.svg" alt="" class="ui-icon">판별 기록</a></nav>
+    <div class="header-actions"><a id="helper-download-link" class="button button-secondary feedback-link helper-download-link" href="https://github.com/E7gear/e7gear.github.io/releases/latest" target="_blank" rel="noopener noreferrer" title="처분 후보를 게임 화면에서 자동 체크하는 Windows 프로그램 (새 탭에서 다운로드 페이지가 열립니다)"><img class="ui-icon" src="/assets/ui/download.svg" alt="">PC 도우미</a><a id="feedback-link" class="button button-secondary feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLSf6El83GLVKiLmqnTRMJop1qd0DCJn1cG2G4m0uoW4VQrffIw/viewform" target="_blank" rel="noopener noreferrer" title="의견 보내기 (새 탭에서 구글 폼이 열립니다)">의견 보내기</a><label class="theme-control"><span>화면</span><select id="theme-select" aria-label="화면 모드"><option value="system">기기 설정</option><option value="light">라이트</option><option value="dark">다크</option></select></label><button class="icon-button" id="settings-toggle" aria-label="판별 설정" title="판별 설정" aria-expanded="false" aria-controls="settings-panel"><img class="ui-icon" src="/assets/ui/settings.svg" alt=""></button></div>
+  </header>
+  <main>
+    <section id="roster-optimizer-panel" class="panel roster-optimizer-panel" hidden aria-label="영웅 자동 세팅"></section>
+    <section id="hero-codex-panel" class="hero-codex-panel" hidden aria-label="영웅 도감"></section>
+    <section class="intro">
+      <div><h1 id="judge-heading">장비 판별</h1><p id="judge-intro-copy">장비 사진을 넣거나 옵션을 직접 입력해 판별하세요.</p></div>
+      <div class="source-summary" id="source-summary"><strong>영웅 장비표</strong><span>기준을 불러오는 중…</span></div>
+    </section>
+    <p id="cloud-runtime-status" class="cloud-runtime-status" role="status" aria-live="polite">장비 판별 기능을 준비하고 있습니다…</p>
+    <aside id="cloud-defaults-bar" aria-label="공용 기준 연결" hidden><button id="cloud-refresh" class="text-button" type="button">연결 다시 확인</button><p id="cloud-defaults-message" role="status"></p></aside>
+    <p id="cloud-defaults-status" class="cloud-defaults-status" role="status" aria-live="polite" hidden></p>
+    <section id="settings-panel" class="settings-panel" hidden aria-labelledby="settings-title">
+      <div class="section-heading"><div><div class="eyebrow">MY COLLECTION</div><h2 id="settings-title">판별 설정</h2></div><button class="icon-button" id="settings-close" aria-label="판별 설정 닫기"><img class="ui-icon" src="/assets/ui/x.svg" alt=""></button></div>
+      <div class="settings-grid"><div class="owned-section"><label class="field-label" for="hero-search">보유 영웅 <span id="owned-count" class="subtle">전체 영웅 기준</span></label><p class="field-help">선택한 영웅의 빌드만 추천합니다. 선택을 비우면 전체 영웅을 확인합니다.</p><input id="hero-search" type="search" placeholder="영웅 이름 검색" autocomplete="off"><div class="hero-tools"><button class="text-button" id="heroes-all" type="button">전체 선택</button><button class="text-button" id="heroes-none" type="button">선택 해제</button></div><div id="owned-heroes" class="owned-heroes"></div></div><div><label class="field-label">강화·보류 기준</label><div id="threshold-settings" class="threshold-settings"></div><div class="notice neutral"><img class="ui-icon" src="/assets/ui/info.svg" alt=""><p>장비표는 사용처를 찾는 기준입니다. 현재 수치와 강화 단계를 별도 기준으로 비교하며, 정보가 부족하면 보류합니다.</p></div><button type="button" id="settings-reset" class="button button-secondary">기본 설정으로 되돌리기</button></div></div>
+    </section>
+    <section id="hero-spec-panel" class="hero-spec-panel panel" hidden aria-labelledby="hero-spec-title">
+      <div class="section-heading"><div><div class="eyebrow">DEFAULT HERO BUILDS</div><h2 id="hero-spec-title">영웅별 옵션 가중치</h2></div><button class="icon-button" id="hero-spec-close" type="button" aria-label="기본 스펙 닫기"><img class="ui-icon" src="/assets/ui/x.svg" alt=""></button></div>
+      <p id="hero-spec-intro" class="hero-spec-intro">영웅과 장비 세트별 옵션 우선순위를 확인하세요. 필요한 속도와 치확만 별도 조건으로 사용합니다.</p>
+      <div id="hero-spec-status" class="hero-spec-status" role="status" aria-live="polite">기본 스펙을 불러오는 중…</div>
+      <div id="hero-spec-navigation" class="hero-spec-navigation" hidden role="group" aria-labelledby="hero-spec-navigation-message"><p id="hero-spec-navigation-message">저장하지 않은 변경이 있습니다.</p><div><button id="hero-spec-save-move" type="button" class="button button-primary">저장 후 이동</button><button id="hero-spec-discard-move" type="button" class="button button-secondary">변경 버리고 이동</button><button id="hero-spec-keep-editing" type="button" class="button button-quiet">계속 입력</button></div></div>
+      <form id="hero-spec-form">
+        <div class="hero-spec-selection"><label>1. 영웅<select id="hero-spec-hero" data-searchable="기본 스펙 영웅" required><option value="">영웅 선택</option></select></label><label>기본 세팅<select id="hero-spec-profile" data-searchable="기본 세팅"><option value="">기본 스펙 없음</option></select></label></div>
+        <fieldset class="hero-spec-sets"><legend>2. 장비 세트</legend><div class="hero-spec-set-grid"><label>첫 번째 세트<select id="hero-spec-set-0" data-searchable="첫 번째 세트" required></select></label><label>두 번째 세트 <span class="optional">선택</span><select id="hero-spec-set-1" data-searchable="두 번째 세트"></select></label><label>세 번째 세트 <span class="optional">선택</span><select id="hero-spec-set-2" data-searchable="세 번째 세트"></select></label></div><p class="field-help">같은 세트도 여러 번 선택할 수 있습니다.</p></fieldset>
+        <div class="hero-spec-stats-heading"><strong>3. 옵션 우선순위 가중치</strong><span>0 미사용 · 1 보조 · 2 유효 · 3 중요 · 4 핵심 · 5 최우선</span></div>
+        <div id="hero-spec-stat-cards" class="hero-spec-stat-cards"></div>
+        <section class="hero-spec-conditions" aria-labelledby="hero-spec-conditions-title">
+          <div class="hero-spec-stats-heading"><strong id="hero-spec-conditions-title">4. 필요한 속도·치확 조건</strong><span>해당 영웅에 필요한 조건만 설정하세요.</span></div>
+          <div id="hero-spec-condition-cards" class="hero-spec-condition-cards"></div>
+        </section>
+        <details class="hero-spec-notes"><summary>메모와 원본 기준</summary><label for="hero-spec-notes">세팅 메모<textarea id="hero-spec-notes" rows="4" maxlength="4000" placeholder="변형 세팅, 우선순위 동률, 옵션 분배 등을 적어두세요."></textarea></label><div id="hero-spec-source-notes"></div></details>
+        <div id="hero-spec-error" class="form-error" role="alert" hidden></div>
+        <div class="hero-spec-footer"><span id="hero-spec-dirty" role="status" aria-live="polite">영웅을 선택하세요.</span><div><button id="hero-spec-delete" type="button" class="button button-delete" disabled hidden>세팅 삭제</button><button id="hero-spec-revert" type="button" class="button button-quiet" disabled hidden>변경 취소</button><button id="hero-spec-save" type="submit" class="button button-primary" disabled hidden>기본 스펙 저장</button></div></div>
+        <div id="hero-spec-delete-confirm" class="hero-spec-delete-confirm" role="alertdialog" aria-modal="false" aria-labelledby="hero-spec-delete-title" aria-describedby="hero-spec-delete-target hero-spec-delete-note" tabindex="-1" hidden>
+          <h3 id="hero-spec-delete-title">세팅 삭제 확인</h3>
+          <strong id="hero-spec-delete-target"></strong>
+          <p id="hero-spec-delete-note"></p>
+          <div class="hero-spec-delete-actions"><button id="hero-spec-delete-cancel" type="button" class="button button-secondary">취소</button><button id="hero-spec-delete-apply" type="button" class="button button-danger">이 세팅 삭제</button></div>
+        </div>
+      </form>
+    </section>
+    <section id="gear-planner-panel" class="panel gear-planner-panel" hidden aria-labelledby="gear-planner-title">
+      <div class="section-heading"><div><div class="eyebrow">GEAR PLANNER</div><h2 id="gear-planner-title">목표 스펙 계산</h2></div><div class="equipment-actions"><button id="gear-planner-reset" class="text-button" type="button" aria-label="목표 스펙 계산 입력 초기화" disabled>입력 초기화</button><button id="gear-planner-close" class="icon-button" type="button" aria-label="목표 스펙 계산 닫기"><img class="ui-icon" src="/assets/ui/x.svg" alt=""></button></div></div>
+      <p class="planner-intro">지금 가진 장비를 고정하고, 원하는 스펙까지 남은 부위에 어느 정도의 옵션이 필요한지 확인하세요.</p>
+      <p id="gear-planner-status" class="planner-status" role="status" aria-live="polite">계산 기준을 불러오는 중…</p>
+      <div id="gear-planner-content"></div>
+    </section>
+    <div class="workspace-grid">
+      <section class="panel equipment-panel" aria-labelledby="equipment-title">
+        <div class="section-heading"><div><h2 id="equipment-title">장비 입력</h2></div><div class="equipment-actions"><button class="text-button" id="equipment-reset" type="button">입력 초기화</button></div></div>
+        <div id="judge-item-heading" class="judge-item-heading" hidden>
+          <img id="judge-item-icon" alt="" hidden>
+          <div><h2 id="judge-item-title"></h2><p id="judge-item-note"></p></div>
+        </div>
+        <div class="judge-input-grid">
+        <div class="judge-photo">
+        <div class="capture-area" id="image-input-area" tabindex="0" role="region" aria-label="장비 이미지 입력" aria-describedby="capture-help">
+          <p class="paste-help"><strong>캡처 이미지 붙여넣기</strong><span><kbd>Ctrl</kbd> + <kbd>V</kbd></span></p>
+          <div class="capture-controls"><button class="button button-secondary upload-button" id="judge-photo-button" type="button"><img class="ui-icon" src="/assets/ui/image.svg" alt=""><span>장비 사진 선택</span></button><input id="image-file" type="file" accept="image/png,image/jpeg" hidden><a class="button button-quiet" href="#roster-optimizer-panel">옵티마이저 파일로 일괄 판별</a></div>
+          <div class="image-preview" id="image-preview" hidden><h3>원본 사진</h3><div class="crop-stage" id="crop-stage"><img id="gear-image" alt="인식할 장비 스크린샷" draggable="false"><div class="crop-selection" id="crop-selection" hidden></div></div><div class="image-toolbar"><span id="image-info">장비 영역을 확인하세요</span><div><button class="text-button" id="crop-toggle" type="button">장비 영역 지정</button><button class="text-button" id="crop-read" type="button" hidden>선택 영역 읽기</button><button class="text-button" id="image-clear" type="button">닫기</button></div></div></div>
+          <details id="capture-details" class="capture-details"><summary>인식 정보·사용 방법</summary><p class="field-help" id="capture-help">장비 스크린샷을 복사한 뒤 Ctrl+V로 붙여넣으세요. 이미지 파일을 선택하거나 끌어 놓을 수도 있습니다. PNG·JPEG, 최대 10MB.</p><details id="ocr-details" hidden><summary>인식한 원문 보기</summary><pre id="ocr-text"></pre></details><div id="capture-status" class="capture-status"></div></details>
+        </div>
+        <div id="capture-feedback" class="capture-feedback" role="status" aria-live="polite" hidden></div>
+        </div>
+        <form id="equipment-form">
+          <section id="judge-option-summary" class="judge-option-summary" aria-labelledby="judge-options-title" hidden>
+            <div class="judge-options-header"><h3 id="judge-options-title">읽은 옵션</h3><button id="judge-edit-options" class="text-button" type="button" aria-controls="judge-option-editor">옵션 수정</button></div>
+            <p class="judge-option-label">주옵션</p><dl id="judge-main-option" aria-label="주옵션"></dl>
+            <p class="judge-option-label">부옵션</p><dl id="judge-sub-options" aria-label="부옵션"></dl>
+          </section>
+          <div id="judge-option-editor">
+          <div class="form-divider"><span>장비 옵션</span><span>직접 입력하거나 인식 결과를 수정하세요</span></div>
+          <div class="form-grid"><label class="icon-field">부위<img id="slot-icon" class="field-icon" alt="" hidden><select id="slot" data-searchable="장비 부위" required></select></label><label class="icon-field">세트<img id="set-icon" class="field-icon set-icon" alt="" hidden><select id="set" data-searchable="장비 세트" required></select></label><label>강화 단계<select id="enhancement" required></select></label><label>게임 장비점수 <span class="optional">선택</span><input id="gear-score" type="number" min="0" max="200" placeholder="화면에 표시된 점수" aria-describedby="gear-score-help"></label></div>
+          <p class="field-help" id="gear-score-help">장비점수 없이도 판별할 수 있습니다.</p>
+          <div class="mainstat-row"><label class="icon-field">주옵션<img id="mainstat-icon" class="field-icon" alt="" hidden><select id="mainstat" data-searchable="주옵션" aria-describedby="mainstat-auto-value" required></select></label><input id="mainstat-value" type="hidden"><p id="mainstat-auto-value" class="field-help" aria-live="polite">주옵션 수치는 장비 레벨과 강화 단계에 따라 자동 적용됩니다.</p></div>
+          <div class="substats-heading"><label class="field-label">부옵션</label><span>고정 수치와 %를 구분하세요</span></div>
+          <div id="substats" class="substats"></div>
+
+          <div id="input-score-summary" class="input-score-summary" hidden><span>공통 부옵점수</span><strong id="input-common-score"></strong></div>
+          <div id="reforge-inputs" class="reforge-inputs" hidden><label class="checkbox-label"><input id="reforge-level85" type="checkbox" aria-describedby="reforge-input-note">85렙 장비 재련 후 예상 수치로 계산 <span class="optional">평가 기준 선택</span></label><label id="reforge-excluded-label" class="checkbox-label" hidden><input id="reforge-excluded" type="checkbox">재련 불가 예외 장비</label><p id="reforge-input-note" class="field-help" role="status" aria-live="polite"></p></div>
+          <details id="gear-model-details" class="capture-details"><summary>장비 레벨·강화 정보 수정 <span class="optional">선택</span></summary><p id="gear-model-info" class="field-help">인식 정보 미확인</p><p id="gear-model-help" class="field-help">인식 정보가 빠지거나 틀린 경우에만 수정하세요.</p><label>확인한 장비 정보<select id="gear-model-preset"><option value="">인식 결과 사용</option><option value="normal:85:전설">일반 85 · 전설</option><option value="normal:85:영웅">일반 85 · 영웅</option><option value="normal:88:전설">일반 88 · 전설</option><option value="normal:88:영웅">일반 88 · 영웅</option><option value="normal:90:전설">일반 재련 90 · 전설</option><option value="normal:90:영웅">일반 재련 90 · 영웅</option><option value="otherworld">이계 장비 · 분포 기준 미지원</option></select></label></details>
+          </div>
+          <div id="form-error" class="form-error" role="alert" hidden></div>
+          <div class="judge-submit-row">
+          <div class="judge-grade-settings"><label for="rta-target-grade">판별 기준<select id="rta-target-grade" aria-label="장비 판별 목표 실레나 등급" aria-describedby="rta-target-grade-note"><option value="warlord">워로드</option><option value="emperor">엠페러</option><option value="legend">레전드</option></select></label><p id="rta-target-grade-note" class="field-help" role="status" aria-live="polite">선택한 등급으로 판별합니다.</p></div>
+          <button class="button button-primary evaluate-button" id="evaluate-button" type="submit"><span>장비 판별하기</span><img class="ui-icon" src="/assets/ui/arrow-right.svg" alt=""></button>
+          </div>
+          <details id="opener-speed-inputs" class="opener-speed-inputs" hidden>
+            <summary>영웅별 목표와 현재 세팅 <span class="optional">선택</span></summary>
+            <p class="field-help">영웅과 빌드를 선택해 필요한 평균 속도와 치명확률의 남은 필요량을 확인합니다.</p>
+            <div class="opener-speed-grid"><label>영웅<select id="opener-hero" data-searchable="평가 영웅" aria-describedby="opener-speed-goal"></select></label><label>빌드<select id="speed-build" data-searchable="영웅 빌드" aria-describedby="opener-speed-goal"></select></label><label>목표 최종 속도<input id="speed-minimum" type="number" min="0" max="600" step="1" placeholder="목표 속도" aria-describedby="speed-minimum-note"></label><label>기본 속도<input id="speed-base" type="number" min="1" max="250" step="1" placeholder="게임 자료 자동 사용" aria-describedby="speed-base-note"></label><label>완성 신발 주옵 속도<input id="speed-boots" type="number" min="0" max="60" step="1" value="45" aria-describedby="speed-budget-note"></label><label>전용장비 속도<input id="speed-exclusive" type="number" min="0" max="100" step="1" placeholder="자동 반영 · 미착용 0" aria-describedby="speed-budget-note"></label><label>기타 고정 속도<input id="speed-extra" type="number" min="0" max="100" step="1" value="0" aria-describedby="speed-budget-note"></label><label>다른 장비에서 챙길 부옵 속도<input id="speed-realistic-limit" type="number" min="1" max="60" step="1" value="19" aria-describedby="speed-realistic-note"></label></div>
+            <p id="opener-speed-goal" class="opener-speed-goal"></p>
+            <div id="selected-hero-target-reference" hidden></div>
+            <div id="speed-budget-preview" class="speed-budget-preview" aria-live="polite"></div>
+            <p id="speed-base-note" class="field-help">기본 속도는 게임 자료를 사용합니다. 직접 입력하면 해당 빌드에서만 바뀌며, 비우면 자동 값으로 돌아갑니다.</p>
+            <p id="speed-minimum-note" class="field-help">목표와 계산 조건은 빌드별로 저장합니다. 비우면 기본 목표를 사용하고, 0이면 속도 목표를 적용하지 않습니다. 통계 기본 목표는 최근 세팅 표본의 하위 참고(P25)이며 워로드 최소 스펙이 아닙니다. 권장 참고(P50)나 개인 목표를 직접 입력하면 그 값이 우선합니다.</p>
+            <p id="speed-realistic-note" class="field-help">보유 장비에서 한 부위당 챙길 수 있는 부옵 속도를 입력하세요.</p>
+            <p id="speed-budget-note" class="field-help">완성 신발 속도 45와 빌드의 완성 세트 효과를 기본으로 사용합니다. 속도 전용장비는 확인된 최대 수치로 장착하는 계획이며, 미착용 또는 다른 수치는 직접 입력하세요. 전용장비는 세트 증가율을 곱한 기본 속도와 별도로 더합니다. 비속도 신발은 0과 여섯 부위 평균을 사용합니다. 전투 중 버프·행동 게이지는 착용 속도에 합산하지 않습니다.</p>
+            <label class="speed-total-label">현재 세팅 최종 속도 <span class="optional">선택 확인</span><input id="opener-total-speed" type="number" min="1" max="600" step="1" placeholder="평균 계산에는 필요하지 않습니다" aria-describedby="opener-speed-input-note"></label>
+            <p id="opener-speed-input-note" class="field-help">목표와 기본 속도로 장비에 필요한 평균 속도를 계산합니다. 최종 속도를 입력하면 실제 세팅도 함께 확인합니다. 장비·이미지·빌드·계산 조건이 바뀌면 최종 속도 입력은 비워집니다.</p>
+            <div class="critical-chance-context">
+              <strong>치명확률 초과 확인 <span class="optional">선택한 영웅·빌드에만 적용</span></strong>
+              <div class="opener-speed-grid"><label>이 장비를 제외한 치명확률<input id="other-critical-chance" type="number" min="0" max="1000" step="any" placeholder="미입력 시 초과 감점 없음" aria-describedby="critical-chance-context-note"></label><label>필요 치명확률<input id="target-critical-chance" type="number" min="0" max="100" step="any" value="100" aria-describedby="critical-chance-target-note critical-chance-context-note"></label></div>
+              <p id="critical-chance-target-note" class="field-help">필요 치명확률은 기본 100%입니다. 영웅 기본 스펙에 목표가 있으면 그 값을 사용합니다.</p>
+              <p id="critical-chance-context-note" class="field-help">영웅의 기본 치확, 다른 다섯 부위, 세트·각인·상시 효과까지 포함한 %를 넣으세요. 현재 장비의 치확은 제외합니다. 나머지 세팅을 모르면 비워 두세요. 현재 세팅의 직접 입력값은 저장하지 않으며 장비·이미지·영웅·빌드가 바뀌면 초기화합니다.</p>
+            </div>
+          </details>
+        </form>
+        </div>
+      </section>
+      <section class="results-column" aria-labelledby="results-title">
+        <div class="panel result-panel"><div class="section-heading"><div><h2 id="results-title" tabindex="-1">판별 결과</h2></div><span class="result-tag" id="result-tag">분석 대기</span></div>
+          <div class="empty-result" id="empty-result"><img class="empty-glyph" src="/assets/brand.png" alt=""><h3>장비의 가능성을 찾아보세요</h3><p>장비를 입력하면 강화 판단과<br>어울리는 영웅을 함께 보여드립니다.</p><div class="analysis-steps"><span>세트</span><span>주옵션</span><span>부옵션·수치</span></div></div>
+          <div id="result-content" hidden>
+            <div id="decision-banner" class="decision-banner">
+              <div class="decision-top"><span id="decision-symbol" aria-hidden="true"></span><div><div id="decision-label" class="decision-label"></div><h3 id="decision-title"></h3><div id="item-summary" class="item-summary"></div></div></div>
+              <div id="decision-goals" class="enhancement-routes" hidden></div>
+              <p id="decision-summary" class="decision-summary" hidden></p><p id="decision-caution" class="decision-caution" hidden></p>
+              <div class="decision-featured"><div id="decision-hero" class="decision-hero" hidden></div><div id="decision-metrics" class="decision-metrics" hidden></div></div>
+            </div>
+            <div id="reforge-preview" class="gear-score-overview" role="region" aria-label="재련 후 예상" aria-live="polite" hidden></div>
+            <p id="result-brief" class="result-brief" hidden></p>
+
+          </div>
+        </div>
+        <div class="panel recommendations-panel"><div class="section-heading"><div><h2>영웅별 장비 평가</h2></div><span class="count-pill" id="recommendation-count">0</span></div><p class="recommendation-caption" id="recommendation-caption">영웅별 현재 유효옵과 강화·보관 조건을 확인합니다.</p><details class="score-guide"><summary>평가 기준 안내</summary><p class="score-legend">첫 줄은 선택한 실레나 등급의 목표 스펙에 필요한 부위 평균 기여 대비 현재 장비의 달성도입니다. 기본 능력치·세트·주옵을 뺀 필요 부옵을 장착 가능한 부위에 나누며, 우측의 유효 선택 주옵은 현재 수치와 90레벨 +15 기준 수치를 각각 기여에 반영합니다. 깡 부옵은 합산하지 않습니다. 현재 장비가 평균보다 낮아도 다른 부위에서 보충할 수 있으면 허용합니다. 나머지 장비에서 높은 속도를 챙겨야 하는 경우에는 달성도를 낮춰 표시합니다. 100%는 부위 평균 기여 충족이며, 최종 착용 시 능력치별 목표도 확인하세요. 미완성 장비도 현재 수치를 최종 목표와 비교합니다. 강화·보관 판정은 성장 가능성과 주옵·핵심옵 조건을 함께 평가하며 100% 미만이어도 추천할 수 있습니다. 게임점수는 별도입니다. 계산에 사용한 목표·필요 평균·주옵 가정은 영웅 상세의 ‘목표 등급 평균 비교’에서 볼 수 있습니다.</p><details id="meta-note" class="meta-note" hidden><summary>공식 픽밴 조사 기준</summary><p id="meta-note-text"></p></details></details><div class="recommendation-columns" aria-hidden="true"><span>영웅</span><span>추천 세트</span><span>목표 달성도 · 유효옵</span><span>판정</span></div><div id="recommendation-list" class="recommendation-list"><div class="small-empty">판별 후 영웅별 현재 옵션 평가와 다음 선택이 표시됩니다.</div></div><button id="show-more" type="button" class="button button-quiet show-more" hidden>영웅 더 보기</button>
+          <div id="result-actions" class="result-actions" hidden>
+            <details id="result-detail-all" class="result-details"><summary>점수 계산 · 강화 단계 기준 보기</summary><div id="gear-score-overview" class="gear-score-overview" hidden></div><div id="decision-use" class="decision-use" hidden></div><div id="boot-policy" class="speed-projection" hidden></div><div id="speed-projection" class="speed-projection" hidden></div><div class="rule-notes"><div id="growth-rules" class="rule-note" hidden></div><div id="mana-control" class="rule-note" hidden></div></div><ul id="decision-reasons" class="decision-reasons"></ul><div id="result-warnings" class="result-warnings"></div></details>
+            <div class="result-footer"><span id="confidence-note"></span><button class="button button-secondary" type="button" id="save-button"><img class="ui-icon" src="/assets/ui/save.svg" alt="">결과 저장</button></div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section class="panel history-panel" aria-labelledby="history-title"><div class="section-heading"><div><div class="eyebrow">MY NOTES</div><h2 id="history-title">저장한 판별 기록</h2></div><button class="text-button" type="button" id="history-refresh"><img class="ui-icon" src="/assets/ui/refresh-cw.svg" alt="">새로고침</button></div><p class="field-help">판별 기록과 개인 설정은 현재 브라우저에 저장됩니다.</p><div id="history-list" class="history-list"><div class="small-empty">저장한 결과가 여기에 표시됩니다.</div></div></section>
+    <footer class="site-footer"><span>에픽세븐 장비 연구소</span><span>실제 강화·판매는 게임에서 직접 결정하세요.</span><span id="cloud-connection-status" role="status" aria-live="polite">판별 기준을 불러오는 중…</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
