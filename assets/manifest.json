@@ -1,0 +1,5154 @@
+{
+  "schema_version": 1,
+  "heroes": {
+    "고독한 늑대 페이라": "/assets/heroes/c2125.png",
+    "기원의 라스": "/assets/heroes/c2001.png",
+    "나락의 세실리아": "/assets/heroes/c2002.png",
+    "노토스": "/assets/heroes/c2181.png",
+    "달토끼 도미니엘": "/assets/heroes/c6037.png",
+    "도시의 그림자 슈": "/assets/heroes/c2101.png",
+    "레노아": "/assets/heroes/c1193.png",
+    "리나크": "/assets/heroes/c1168.png",
+    "리디카": "/assets/heroes/c1046.png",
+    "리안나 루시엘라": "/assets/heroes/c2185.png",
+    "리제트": "/assets/heroes/c2186.png",
+    "릴리아스": "/assets/heroes/c1089.png",
+    "메이드 클로에": "/assets/heroes/c2049.png",
+    "메이린": "/assets/heroes/c1191.png",
+    "모르트": "/assets/heroes/c1104.png",
+    "미지의 가능성 아카테스": "/assets/heroes/c6017.png",
+    "미지의 개척자 폴리티스": "/assets/heroes/c5112.png",
+    "바다의 유령 폴리티스": "/assets/heroes/c2112.png",
+    "방관자 화영": "/assets/heroes/c2128.png",
+    "방랑자 실크": "/assets/heroes/c2004.png",
+    "백은칼날의 아라민타": "/assets/heroes/c2048.png",
+    "베로니카": "/assets/heroes/c1150.png",
+    "벨리안": "/assets/heroes/c1117.png",
+    "보건교사 율하": "/assets/heroes/c2131.png",
+    "보검의 군주 이세리아": "/assets/heroes/c6024.png",
+    "불신자 리디카": "/assets/heroes/c2046.png",
+    "빌트레드": "/assets/heroes/c1007.png",
+    "빛의 루엘": "/assets/heroes/c1022.png",
+    "사령관 파벨": "/assets/heroes/c2080.png",
+    "사르미아": "/assets/heroes/c1177.png",
+    "사막의 보석 바사르": "/assets/heroes/c2053.png",
+    "사자왕 체르미아": "/assets/heroes/c2079.png",
+    "살로메": "/assets/heroes/c2184.png",
+    "설화": "/assets/heroes/c1176.png",
+    "셀린": "/assets/heroes/c1103.png",
+    "슈니엘": "/assets/heroes/c1060.png",
+    "슈리": "/assets/heroes/c1020.png",
+    "스트라제스": "/assets/heroes/c1034.png",
+    "신월의 루나": "/assets/heroes/c2066.png",
+    "심연의 유피네": "/assets/heroes/c2016.png",
+    "심해의 눈 후미르": "/assets/heroes/c5147.png",
+    "아람": "/assets/heroes/c5175.png",
+    "아미드": "/assets/heroes/c1143.png",
+    "아키": "/assets/heroes/c1179.png",
+    "어둠의 목자 디에네": "/assets/heroes/c2076.png",
+    "어둠의 코르부스": "/assets/heroes/c2012.png",
+    "어린 셰나": "/assets/heroes/c1162.png",
+    "어린 여왕 샬롯": "/assets/heroes/c2009.png",
+    "에스텔": "/assets/heroes/c1183.png",
+    "엘레나": "/assets/heroes/c1091.png",
+    "엘비라": "/assets/heroes/c1148.png",
+    "여름 방학 샬롯": "/assets/heroes/c5009.png",
+    "여명의 서곡 루트비히": "/assets/heroes/c5069.png",
+    "영안의 셀린": "/assets/heroes/c2103.png",
+    "오브": "/assets/heroes/c5190.png",
+    "용왕 샤룬": "/assets/heroes/c2132.png",
+    "율하": "/assets/heroes/c1131.png",
+    "은결의 크리스티": "/assets/heroes/c4123.png",
+    "은빛 해일 화영": "/assets/heroes/c5128.png",
+    "이바나": "/assets/heroes/c1182.png",
+    "일편고월 벨로나": "/assets/heroes/c2071.png",
+    "자유기사 아로웰": "/assets/heroes/c4004.png",
+    "잔혼의 로앤나": "/assets/heroes/c2102.png",
+    "잿빛 숲의 이세리아": "/assets/heroes/c2024.png",
+    "전술형 콜리": "/assets/heroes/c5033.png",
+    "전승의 아미키": "/assets/heroes/c4158.png",
+    "조장 아룬카": "/assets/heroes/c2124.png",
+    "조향사 비브리스": "/assets/heroes/c5154.png",
+    "지오": "/assets/heroes/c1133.png",
+    "집행관 빌트레드": "/assets/heroes/c2007.png",
+    "창공의 일리나브": "/assets/heroes/c2113.png",
+    "천칭의 주인": "/assets/heroes/c6005.png",
+    "최강모델 루루카": "/assets/heroes/c2082.png",
+    "축제의 에다": "/assets/heroes/c5111.png",
+    "카오스교 도끼 대장군": "/assets/heroes/c4025.png",
+    "카웨릭": "/assets/heroes/c1073.png",
+    "쾌속의 기수 세크레트": "/assets/heroes/c5072.png",
+    "토라미": "/assets/heroes/c1171.png",
+    "파도의 균열 엘비라": "/assets/heroes/c2148.png",
+    "페른": "/assets/heroes/c1173.png",
+    "폴리티스": "/assets/heroes/c1112.png",
+    "풍기위원 아리아": "/assets/heroes/c2129.png",
+    "프리다": "/assets/heroes/c1163.png",
+    "프리렌": "/assets/heroes/c1172.png",
+    "하루": "/assets/heroes/c1192.png",
+    "하르세티": "/assets/heroes/c1153.png",
+    "한낮의 유영 플랑": "/assets/heroes/c5110.png",
+    "해적 선장 플랑": "/assets/heroes/c2110.png",
+    "헤카테": "/assets/heroes/c1178.png",
+    "현자 바알&세잔": "/assets/heroes/c2015.png",
+    "호반의 마녀 테네브리아": "/assets/heroes/c6050.png",
+    "홍염의 아밍": "/assets/heroes/c2008.png",
+    "화원의 리디카": "/assets/heroes/c5046.png",
+    "후계자 태유": "/assets/heroes/c2127.png",
+    "바니걸 마피아 유피네": "/assets/heroes/c7016.png",
+    "바니걸 명탐정 모로": "/assets/heroes/c2187.png",
+    "바니걸 메이드 세실리아": "/assets/heroes/c5002.png",
+    "프시케": "/assets/heroes/c2188.png",
+    "Abigail": "/assets/heroes/c1144.png",
+    "아비게일": "/assets/heroes/c1144.png",
+    "Abyssal Yufine": "/assets/heroes/c2016.png",
+    "Achates": "/assets/heroes/c1017.png",
+    "아카테스": "/assets/heroes/c1017.png",
+    "Adin": "/assets/heroes/c3143.png",
+    "아딘": "/assets/heroes/c3143.png",
+    "Adlay": "/assets/heroes/c3043.png",
+    "아들라이": "/assets/heroes/c3043.png",
+    "Adventurer Ras": "/assets/heroes/c5001.png",
+    "모험가 라스": "/assets/heroes/c5001.png",
+    "Afternoon Soak Flan": "/assets/heroes/c5110.png",
+    "Ainos": "/assets/heroes/c3105.png",
+    "아이노스": "/assets/heroes/c3105.png",
+    "Ainos 2.0": "/assets/heroes/c4105.png",
+    "제2형 아이노스": "/assets/heroes/c4105.png",
+    "Ains": "/assets/heroes/c3093.png",
+    "에인즈": "/assets/heroes/c3093.png",
+    "Ainz Ooal Gown": "/assets/heroes/c1155.png",
+    "아인즈 울 고운": "/assets/heroes/c1155.png",
+    "Aither": "/assets/heroes/c1018.png",
+    "아이테르": "/assets/heroes/c1018.png",
+    "Aki": "/assets/heroes/c1179.png",
+    "Albedo": "/assets/heroes/c1156.png",
+    "알베도": "/assets/heroes/c1156.png",
+    "Alencia": "/assets/heroes/c1100.png",
+    "알렌시아": "/assets/heroes/c1100.png",
+    "Alexa": "/assets/heroes/c3012.png",
+    "알렉사": "/assets/heroes/c3012.png",
+    "All-Rounder Wanda": "/assets/heroes/c4065.png",
+    "만능해결사 완다": "/assets/heroes/c4065.png",
+    "Ambitious Tywin": "/assets/heroes/c2042.png",
+    "야심가 타이윈": "/assets/heroes/c2042.png",
+    "Amid": "/assets/heroes/c1143.png",
+    "Amiki": "/assets/heroes/c3158.png",
+    "아미키": "/assets/heroes/c3158.png",
+    "Angel of Light Angelica": "/assets/heroes/c6062.png",
+    "빛의 천사 안젤리카": "/assets/heroes/c6062.png",
+    "Angelic Montmorancy": "/assets/heroes/c4042.png",
+    "수호천사 몽모랑시": "/assets/heroes/c4042.png",
+    "Angelica": "/assets/heroes/c1062.png",
+    "안젤리카": "/assets/heroes/c1062.png",
+    "Apocalypse Ravi": "/assets/heroes/c2019.png",
+    "화란의 라비": "/assets/heroes/c2019.png",
+    "Aram": "/assets/heroes/c5175.png",
+    "Aramintha": "/assets/heroes/c1048.png",
+    "아라민타": "/assets/heroes/c1048.png",
+    "Arbiter Vildred": "/assets/heroes/c2007.png",
+    "Archdemon's Shadow": "/assets/heroes/c5004.png",
+    "마신의 그림자": "/assets/heroes/c5004.png",
+    "Architect Laika": "/assets/heroes/c2099.png",
+    "설계자 라이카": "/assets/heroes/c2099.png",
+    "Argent Waves Hwayoung": "/assets/heroes/c5128.png",
+    "Aria": "/assets/heroes/c1129.png",
+    "아리아": "/assets/heroes/c1129.png",
+    "Armin": "/assets/heroes/c1008.png",
+    "아밍": "/assets/heroes/c1008.png",
+    "Arowell": "/assets/heroes/c3004.png",
+    "아로웰": "/assets/heroes/c3004.png",
+    "Arunka": "/assets/heroes/c1124.png",
+    "아룬카": "/assets/heroes/c1124.png",
+    "Assassin Cartuja": "/assets/heroes/c2013.png",
+    "암살자 카르투하": "/assets/heroes/c2013.png",
+    "Assassin Cidd": "/assets/heroes/c2014.png",
+    "암살자 시더": "/assets/heroes/c2014.png",
+    "Assassin Coli": "/assets/heroes/c2033.png",
+    "암살자 콜리": "/assets/heroes/c2033.png",
+    "Astromancer Elena": "/assets/heroes/c2091.png",
+    "별의 신탁 엘레나": "/assets/heroes/c2091.png",
+    "Aubade Ludwig": "/assets/heroes/c5069.png",
+    "Aube": "/assets/heroes/c5190.png",
+    "Auxiliary Lots": "/assets/heroes/c2031.png",
+    "보조형 랏츠": "/assets/heroes/c2031.png",
+    "Azalea": "/assets/heroes/c3031.png",
+    "아젤리아": "/assets/heroes/c3031.png",
+    "Baal & Sezan": "/assets/heroes/c1015.png",
+    "바알&세잔": "/assets/heroes/c1015.png",
+    "Bad Cat Armin": "/assets/heroes/c6008.png",
+    "배드캣 아밍": "/assets/heroes/c6008.png",
+    "Baiken": "/assets/heroes/c1093.png",
+    "바이켄": "/assets/heroes/c1093.png",
+    "Basar": "/assets/heroes/c1053.png",
+    "바사르": "/assets/heroes/c1053.png",
+    "Bask": "/assets/heroes/c3006.png",
+    "바스크": "/assets/heroes/c3006.png",
+    "Batisse": "/assets/heroes/c3095.png",
+    "바터스": "/assets/heroes/c3095.png",
+    "Beehoo": "/assets/heroes/c1141.png",
+    "비후": "/assets/heroes/c1141.png",
+    "Belian": "/assets/heroes/c1117.png",
+    "Bellona": "/assets/heroes/c1071.png",
+    "벨로나": "/assets/heroes/c1071.png",
+    "Benevolent Romann": "/assets/heroes/c2043.png",
+    "자애의 로만": "/assets/heroes/c2043.png",
+    "Benimaru": "/assets/heroes/c1146.png",
+    "베니마루": "/assets/heroes/c1146.png",
+    "Bernard": "/assets/heroes/c3162.png",
+    "버나드": "/assets/heroes/c3162.png",
+    "Birgitta": "/assets/heroes/c1160.png",
+    "비르기타": "/assets/heroes/c1160.png",
+    "Blaze Dingo": "/assets/heroes/c2021.png",
+    "열화의 딩고": "/assets/heroes/c2021.png",
+    "Blood Blade Karin": "/assets/heroes/c2011.png",
+    "혈검 카린": "/assets/heroes/c2011.png",
+    "Blood Moon Haste": "/assets/heroes/c2039.png",
+    "적월의 귀족 헤이스트": "/assets/heroes/c2039.png",
+    "Blooming Lidica": "/assets/heroes/c5046.png",
+    "Bomb Model Kanna": "/assets/heroes/c1097.png",
+    "카논": "/assets/heroes/c1097.png",
+    "Boss Arunka": "/assets/heroes/c2124.png",
+    "Briar Witch Iseria": "/assets/heroes/c2024.png",
+    "Brieg": "/assets/heroes/c1145.png",
+    "브리그": "/assets/heroes/c1145.png",
+    "Butcher Corps Inquisitor": "/assets/heroes/c3001.png",
+    "도살부대원": "/assets/heroes/c3001.png",
+    "Byblis": "/assets/heroes/c1154.png",
+    "비브리스": "/assets/heroes/c1154.png",
+    "Bystander Hwayoung": "/assets/heroes/c2128.png",
+    "Camilla": "/assets/heroes/c3124.png",
+    "카밀라": "/assets/heroes/c3124.png",
+    "Captain Rikoris": "/assets/heroes/c4034.png",
+    "선봉대장 리코리스": "/assets/heroes/c4034.png",
+    "Carmainerose": "/assets/heroes/c3071.png",
+    "카마인로즈": "/assets/heroes/c3071.png",
+    "Carrot": "/assets/heroes/c3051.png",
+    "캐롯": "/assets/heroes/c3051.png",
+    "Cartuja": "/assets/heroes/c1013.png",
+    "카르투하": "/assets/heroes/c1013.png",
+    "Cecilia": "/assets/heroes/c1002.png",
+    "세실리아": "/assets/heroes/c1002.png",
+    "Celeste": "/assets/heroes/c3064.png",
+    "셀레스트": "/assets/heroes/c3064.png",
+    "Celestial Mercedes": "/assets/heroes/c2005.png",
+    "외우주의 메르세데스": "/assets/heroes/c2005.png",
+    "Celine": "/assets/heroes/c1103.png",
+    "Cerise": "/assets/heroes/c1081.png",
+    "세리스": "/assets/heroes/c1081.png",
+    "Cermia": "/assets/heroes/c1079.png",
+    "체르미아": "/assets/heroes/c1079.png",
+    "Challenger Dominiel": "/assets/heroes/c2037.png",
+    "도전자 도미니엘": "/assets/heroes/c2037.png",
+    "Champion Zerato": "/assets/heroes/c2010.png",
+    "승부의 제라토": "/assets/heroes/c2010.png",
+    "Chaos Inquisitor": "/assets/heroes/c4001.png",
+    "카오스교 도살추적자": "/assets/heroes/c4001.png",
+    "Chaos Sect Axe": "/assets/heroes/c4025.png",
+    "Charles": "/assets/heroes/c1027.png",
+    "찰스": "/assets/heroes/c1027.png",
+    "Charlotte": "/assets/heroes/c1009.png",
+    "샬롯": "/assets/heroes/c1009.png",
+    "Chloe": "/assets/heroes/c1049.png",
+    "클로에": "/assets/heroes/c1049.png",
+    "Choux": "/assets/heroes/c1101.png",
+    "슈": "/assets/heroes/c1101.png",
+    "Christy": "/assets/heroes/c3123.png",
+    "크리스티": "/assets/heroes/c3123.png",
+    "Church of Ilryos Axe": "/assets/heroes/c3025.png",
+    "일리오스교 도끼병": "/assets/heroes/c3025.png",
+    "Cidd": "/assets/heroes/c1014.png",
+    "시더": "/assets/heroes/c1014.png",
+    "Clarissa": "/assets/heroes/c1028.png",
+    "클라릿사": "/assets/heroes/c1028.png",
+    "Claudia": "/assets/heroes/c3156.png",
+    "클라우디아": "/assets/heroes/c3156.png",
+    "Closer Charles": "/assets/heroes/c2027.png",
+    "종결자 찰스": "/assets/heroes/c2027.png",
+    "Coli": "/assets/heroes/c1033.png",
+    "콜리": "/assets/heroes/c1033.png",
+    "Command Model Laika": "/assets/heroes/c1099.png",
+    "지휘형 라이카": "/assets/heroes/c1099.png",
+    "Commander Lorina": "/assets/heroes/c4035.png",
+    "지휘관 로리나": "/assets/heroes/c4035.png",
+    "Commander Pavel": "/assets/heroes/c2080.png",
+    "Conqueror Lilias": "/assets/heroes/c2089.png",
+    "지배자 릴리아스": "/assets/heroes/c2089.png",
+    "Corvus": "/assets/heroes/c1012.png",
+    "코르부스": "/assets/heroes/c1012.png",
+    "Crescent Moon Rin": "/assets/heroes/c2054.png",
+    "초승달 무희 링": "/assets/heroes/c2054.png",
+    "Crimson Armin": "/assets/heroes/c2008.png",
+    "Crozet": "/assets/heroes/c1036.png",
+    "크로제": "/assets/heroes/c1036.png",
+    "Dark Corvus": "/assets/heroes/c2012.png",
+    "Death Dealer Ray": "/assets/heroes/c2090.png",
+    "죽음의 탐구자 레이": "/assets/heroes/c2090.png",
+    "Desert Jewel Basar": "/assets/heroes/c2053.png",
+    "Designer Lilibet": "/assets/heroes/c2095.png",
+    "디자이너 릴리벳": "/assets/heroes/c2095.png",
+    "Destina": "/assets/heroes/c2022.png",
+    "데스티나": "/assets/heroes/c2022.png",
+    "Diene": "/assets/heroes/c1076.png",
+    "디에네": "/assets/heroes/c1076.png",
+    "Dingo": "/assets/heroes/c1021.png",
+    "딩고": "/assets/heroes/c1021.png",
+    "Disciplinary Prefect Aria": "/assets/heroes/c2129.png",
+    "Dizzy": "/assets/heroes/c1094.png",
+    "디지": "/assets/heroes/c1094.png",
+    "Doll Maker Pearlhorizon": "/assets/heroes/c4073.png",
+    "인형제작자 펄호라이즌": "/assets/heroes/c4073.png",
+    "Dominiel": "/assets/heroes/c1037.png",
+    "도미니엘": "/assets/heroes/c1037.png",
+    "Doris": "/assets/heroes/c3044.png",
+    "도리스": "/assets/heroes/c3044.png",
+    "Dragon Bride Senya": "/assets/heroes/c2106.png",
+    "용의 반려 셰나": "/assets/heroes/c2106.png",
+    "Dragon King Sharun": "/assets/heroes/c2132.png",
+    "Eaton": "/assets/heroes/c3094.png",
+    "이튼": "/assets/heroes/c3094.png",
+    "Eda": "/assets/heroes/c1111.png",
+    "에다": "/assets/heroes/c1111.png",
+    "Edward Elric": "/assets/heroes/c1134.png",
+    "에드워드 엘릭": "/assets/heroes/c1134.png",
+    "Elena": "/assets/heroes/c1091.png",
+    "Eligos": "/assets/heroes/c1142.png",
+    "엘리고스": "/assets/heroes/c1142.png",
+    "Elphelt": "/assets/heroes/c1105.png",
+    "엘페르트": "/assets/heroes/c1105.png",
+    "Elson": "/assets/heroes/c3054.png",
+    "엘슨": "/assets/heroes/c3054.png",
+    "Elvira": "/assets/heroes/c1148.png",
+    "Emilia": "/assets/heroes/c1116.png",
+    "에밀리아": "/assets/heroes/c1116.png",
+    "Empyrean Ilynav": "/assets/heroes/c2113.png",
+    "Enott": "/assets/heroes/c3022.png",
+    "에노트": "/assets/heroes/c3022.png",
+    "Ervalen": "/assets/heroes/c1108.png",
+    "에르발렌": "/assets/heroes/c1108.png",
+    "Estelle": "/assets/heroes/c1183.png",
+    "Eternal Wanderer Ludwig": "/assets/heroes/c2069.png",
+    "영겁의 표류자 루트비히": "/assets/heroes/c2069.png",
+    "Eye of the Abyss Fumyr": "/assets/heroes/c5147.png",
+    "Ezra": "/assets/heroes/c3157.png",
+    "에즈라": "/assets/heroes/c3157.png",
+    "Fairytale Tenebria": "/assets/heroes/c5050.png",
+    "메르헨 테네브리아": "/assets/heroes/c5050.png",
+    "Faithless Lidica": "/assets/heroes/c2046.png",
+    "Falconer Kluri": "/assets/heroes/c4003.png",
+    "매사냥꾼 쿠루리": "/assets/heroes/c4003.png",
+    "Fallen Cecilia": "/assets/heroes/c2002.png",
+    "Fenne": "/assets/heroes/c1170.png",
+    "페네": "/assets/heroes/c1170.png",
+    "Fenris": "/assets/heroes/c1158.png",
+    "펜리스": "/assets/heroes/c1158.png",
+    "Fern": "/assets/heroes/c1173.png",
+    "Festive Eda": "/assets/heroes/c5111.png",
+    "Fighter Maya": "/assets/heroes/c2032.png",
+    "전투형 마야": "/assets/heroes/c2032.png",
+    "Flan": "/assets/heroes/c1110.png",
+    "플랑": "/assets/heroes/c1110.png",
+    "Free Spirit Tieria": "/assets/heroes/c3026.png",
+    "여일의 디에리아": "/assets/heroes/c3026.png",
+    "Frida": "/assets/heroes/c1163.png",
+    "Frieren": "/assets/heroes/c1172.png",
+    "Fumyr": "/assets/heroes/c1147.png",
+    "후미르": "/assets/heroes/c1147.png",
+    "Furious": "/assets/heroes/c1087.png",
+    "퓨리우스": "/assets/heroes/c1087.png",
+    "General Purrgis": "/assets/heroes/c2035.png",
+    "대장 퍼지스": "/assets/heroes/c2035.png",
+    "Genesis Ras": "/assets/heroes/c2001.png",
+    "Glenn": "/assets/heroes/c3103.png",
+    "글렌": "/assets/heroes/c3103.png",
+    "Gloomyrain": "/assets/heroes/c3074.png",
+    "글루미레인": "/assets/heroes/c3074.png",
+    "Godmother": "/assets/heroes/c3101.png",
+    "갓마더": "/assets/heroes/c3101.png",
+    "Great Chief Khawana": "/assets/heroes/c2086.png",
+    "대족장 카와나": "/assets/heroes/c2086.png",
+    "Guard Captain Krau": "/assets/heroes/c5070.png",
+    "호위대장 크라우": "/assets/heroes/c5070.png",
+    "Guider Aither": "/assets/heroes/c2018.png",
+    "구도자 아이테르": "/assets/heroes/c2018.png",
+    "Gunther": "/assets/heroes/c3024.png",
+    "군터": "/assets/heroes/c3024.png",
+    "Harsetti": "/assets/heroes/c1153.png",
+    "Haru": "/assets/heroes/c1192.png",
+    "Hasol": "/assets/heroes/c3135.png",
+    "하솔": "/assets/heroes/c3135.png",
+    "Haste": "/assets/heroes/c1039.png",
+    "헤이스트": "/assets/heroes/c1039.png",
+    "Hataan": "/assets/heroes/c3091.png",
+    "하탄": "/assets/heroes/c3091.png",
+    "Hazel": "/assets/heroes/c3041.png",
+    "헤이즐": "/assets/heroes/c3041.png",
+    "Hecate": "/assets/heroes/c1178.png",
+    "Helen": "/assets/heroes/c3122.png",
+    "헬렌": "/assets/heroes/c3122.png",
+    "Helga": "/assets/heroes/c3023.png",
+    "헬가": "/assets/heroes/c3023.png",
+    "Hellion Lua": "/assets/heroes/c2126.png",
+    "소악마 루아": "/assets/heroes/c2126.png",
+    "Holiday Yufine": "/assets/heroes/c5016.png",
+    "바캉스 유피네": "/assets/heroes/c5016.png",
+    "Holy Flame Adin": "/assets/heroes/c4141.png",
+    "성염의 아딘": "/assets/heroes/c4141.png",
+    "Hurado": "/assets/heroes/c3055.png",
+    "휴라두": "/assets/heroes/c3055.png",
+    "Hwayoung": "/assets/heroes/c1128.png",
+    "화영": "/assets/heroes/c1128.png",
+    "Ian": "/assets/heroes/c3102.png",
+    "이안": "/assets/heroes/c3102.png",
+    "Ilynav": "/assets/heroes/c1113.png",
+    "일리나브": "/assets/heroes/c1113.png",
+    "Immortal Wukong": "/assets/heroes/c1161.png",
+    "불사형 오공": "/assets/heroes/c1161.png",
+    "Inferno Khawazu": "/assets/heroes/c2085.png",
+    "광염의 카와주": "/assets/heroes/c2085.png",
+    "Infinite Horizon Achates": "/assets/heroes/c6017.png",
+    "Inheritor Amiki": "/assets/heroes/c4158.png",
+    "Iseria": "/assets/heroes/c1024.png",
+    "이세리아": "/assets/heroes/c1024.png",
+    "Ivana": "/assets/heroes/c1182.png",
+    "Jack-O": "/assets/heroes/c1130.png",
+    "잭 오": "/assets/heroes/c1130.png",
+    "Januta": "/assets/heroes/c3131.png",
+    "자누타": "/assets/heroes/c3131.png",
+    "Jecht": "/assets/heroes/c3053.png",
+    "제크토": "/assets/heroes/c3053.png",
+    "Jena": "/assets/heroes/c3052.png",
+    "제나": "/assets/heroes/c3052.png",
+    "Jenua": "/assets/heroes/c1055.png",
+    "제뉴아": "/assets/heroes/c1055.png",
+    "Judge Kise": "/assets/heroes/c2006.png",
+    "심판자 키세": "/assets/heroes/c2006.png",
+    "Judith": "/assets/heroes/c3011.png",
+    "쥬디스": "/assets/heroes/c3011.png",
+    "Juni": "/assets/heroes/c3151.png",
+    "쥬니": "/assets/heroes/c3151.png",
+    "Kane": "/assets/heroes/c1152.png",
+    "케인": "/assets/heroes/c1152.png",
+    "Karin": "/assets/heroes/c1011.png",
+    "카린": "/assets/heroes/c1011.png",
+    "Kawerik": "/assets/heroes/c1073.png",
+    "Kayron": "/assets/heroes/c1023.png",
+    "카일론": "/assets/heroes/c1023.png",
+    "Ken": "/assets/heroes/c1047.png",
+    "켄": "/assets/heroes/c1047.png",
+    "Khawana": "/assets/heroes/c1086.png",
+    "카와나": "/assets/heroes/c1086.png",
+    "Khawazu": "/assets/heroes/c1085.png",
+    "카와주": "/assets/heroes/c1085.png",
+    "Kikirat v2": "/assets/heroes/c3084.png",
+    "키키라트 v2": "/assets/heroes/c3084.png",
+    "Kiris": "/assets/heroes/c3063.png",
+    "키리스": "/assets/heroes/c3063.png",
+    "Kise": "/assets/heroes/c1006.png",
+    "키세": "/assets/heroes/c1006.png",
+    "Kitty Clarissa": "/assets/heroes/c2028.png",
+    "고양이 클라릿사": "/assets/heroes/c2028.png",
+    "Kizuna AI": "/assets/heroes/c1107.png",
+    "키즈나 아이": "/assets/heroes/c1107.png",
+    "Kluri": "/assets/heroes/c3003.png",
+    "쿠루리": "/assets/heroes/c3003.png",
+    "Krau": "/assets/heroes/c1070.png",
+    "크라우": "/assets/heroes/c1070.png",
+    "Lady of the Scales": "/assets/heroes/c6005.png",
+    "Laia": "/assets/heroes/c1159.png",
+    "라이아": "/assets/heroes/c1159.png",
+    "Landy": "/assets/heroes/c1109.png",
+    "랑디": "/assets/heroes/c1109.png",
+    "Last Piece Karin": "/assets/heroes/c6011.png",
+    "라스트 피스 카린": "/assets/heroes/c6011.png",
+    "Last Rider Krau": "/assets/heroes/c2070.png",
+    "라스트 라이더 크라우": "/assets/heroes/c2070.png",
+    "Leah": "/assets/heroes/c3163.png",
+    "레아": "/assets/heroes/c3163.png",
+    "Lena": "/assets/heroes/c3092.png",
+    "레나": "/assets/heroes/c3092.png",
+    "Leo": "/assets/heroes/c1029.png",
+    "레오": "/assets/heroes/c1029.png",
+    "Lethe": "/assets/heroes/c5149.png",
+    "레테": "/assets/heroes/c5149.png",
+    "Lidica": "/assets/heroes/c1046.png",
+    "Lilias": "/assets/heroes/c1089.png",
+    "Lilibet": "/assets/heroes/c1095.png",
+    "릴리벳": "/assets/heroes/c1095.png",
+    "Lilka": "/assets/heroes/c3153.png",
+    "릴카": "/assets/heroes/c3153.png",
+    "Lionheart Cermia": "/assets/heroes/c2079.png",
+    "Lisette": "/assets/heroes/c2186.png",
+    "Little Queen Charlotte": "/assets/heroes/c2009.png",
+    "Lone Crescent Bellona": "/assets/heroes/c2071.png",
+    "Lone Wolf Peira": "/assets/heroes/c2125.png",
+    "Lorina": "/assets/heroes/c3035.png",
+    "로리나": "/assets/heroes/c3035.png",
+    "Lots": "/assets/heroes/c1031.png",
+    "랏츠": "/assets/heroes/c1031.png",
+    "Lua": "/assets/heroes/c1126.png",
+    "루아": "/assets/heroes/c1126.png",
+    "Lucy": "/assets/heroes/c3113.png",
+    "루시": "/assets/heroes/c3113.png",
+    "Ludwig": "/assets/heroes/c1069.png",
+    "루트비히": "/assets/heroes/c1069.png",
+    "Luluca": "/assets/heroes/c1082.png",
+    "루루카": "/assets/heroes/c1082.png",
+    "Luna": "/assets/heroes/c1066.png",
+    "루나": "/assets/heroes/c1066.png",
+    "Magic Scholar Doris": "/assets/heroes/c4044.png",
+    "마법학자 도리스": "/assets/heroes/c4044.png",
+    "Maid Chloe": "/assets/heroes/c2049.png",
+    "Martial Artist Ken": "/assets/heroes/c2047.png",
+    "무투가 켄": "/assets/heroes/c2047.png",
+    "Mascot Hazel": "/assets/heroes/c4041.png",
+    "마스코트 헤이즐": "/assets/heroes/c4041.png",
+    "Maya": "/assets/heroes/c1032.png",
+    "마야": "/assets/heroes/c1032.png",
+    "Mediator Kawerik": "/assets/heroes/c2073.png",
+    "조율자 카웨릭": "/assets/heroes/c2073.png",
+    "Mei Lin": "/assets/heroes/c1191.png",
+    "Melany": "/assets/heroes/c3121.png",
+    "멜라니": "/assets/heroes/c3121.png",
+    "Melissa": "/assets/heroes/c1096.png",
+    "멜리사": "/assets/heroes/c1096.png",
+    "Mercedes": "/assets/heroes/c0002.png",
+    "메르세데스": "/assets/heroes/c0002.png",
+    "Mercenary Helga": "/assets/heroes/c4023.png",
+    "자유로운 용병 헬가": "/assets/heroes/c4023.png",
+    "Midnight Gala Lilias": "/assets/heroes/c5089.png",
+    "밤의 연회 릴리아스": "/assets/heroes/c5089.png",
+    "Mighty Scout": "/assets/heroes/m0063.png",
+    "척후병 마이티": "/assets/heroes/m0063.png",
+    "Milim": "/assets/heroes/c1122.png",
+    "밀림": "/assets/heroes/c1122.png",
+    "Mirsa": "/assets/heroes/c3014.png",
+    "미르사": "/assets/heroes/c3014.png",
+    "Mistychain": "/assets/heroes/c3072.png",
+    "미스티체인": "/assets/heroes/c3072.png",
+    "Monarch of the Sword Iseria": "/assets/heroes/c6024.png",
+    "Montmorancy": "/assets/heroes/c3042.png",
+    "몽모랑시": "/assets/heroes/c3042.png",
+    "Moon Bunny Dominiel": "/assets/heroes/c6037.png",
+    "Mort": "/assets/heroes/c1104.png",
+    "Mucacha": "/assets/heroes/c3033.png",
+    "무카차": "/assets/heroes/c3033.png",
+    "Mui": "/assets/heroes/c1044.png",
+    "뮤이": "/assets/heroes/c1044.png",
+    "Muse Rima": "/assets/heroes/c4062.png",
+    "뮤즈 리마": "/assets/heroes/c4062.png",
+    "Muwi": "/assets/heroes/c3132.png",
+    "무위": "/assets/heroes/c3132.png",
+    "Nahkwol": "/assets/heroes/c1151.png",
+    "낙월": "/assets/heroes/c1151.png",
+    "Navy Captain Landy": "/assets/heroes/c2109.png",
+    "해군 대령 랑디": "/assets/heroes/c2109.png",
+    "Nemunas": "/assets/heroes/c3061.png",
+    "네무나스": "/assets/heroes/c3061.png",
+    "New Kid Adin": "/assets/heroes/c2165.png",
+    "전학생 아딘": "/assets/heroes/c2165.png",
+    "New Moon Luna": "/assets/heroes/c2066.png",
+    "Notos": "/assets/heroes/c2181.png",
+    "Ocean Breeze Luluca": "/assets/heroes/c5082.png",
+    "바다 향기 루루카": "/assets/heroes/c5082.png",
+    "Operator Sigret": "/assets/heroes/c2072.png",
+    "오퍼레이터 세크레트": "/assets/heroes/c2072.png",
+    "Orte": "/assets/heroes/c3133.png",
+    "오르테": "/assets/heroes/c3133.png",
+    "Otillie": "/assets/heroes/c3045.png",
+    "오틸리어": "/assets/heroes/c3045.png",
+    "Pavel": "/assets/heroes/c1080.png",
+    "파벨": "/assets/heroes/c1080.png",
+    "Peacemaker Furious": "/assets/heroes/c2087.png",
+    "균형의 퓨리우스": "/assets/heroes/c2087.png",
+    "Pearlhorizon": "/assets/heroes/c3073.png",
+    "펄호라이즌": "/assets/heroes/c3073.png",
+    "Peira": "/assets/heroes/c1125.png",
+    "페이라": "/assets/heroes/c1125.png",
+    "Penelope": "/assets/heroes/c3125.png",
+    "페넬로페": "/assets/heroes/c3125.png",
+    "Perfumer Byblis": "/assets/heroes/c5154.png",
+    "Pernilla": "/assets/heroes/c3165.png",
+    "페닐라": "/assets/heroes/c3165.png",
+    "Pirate Captain Flan": "/assets/heroes/c2110.png",
+    "Politis": "/assets/heroes/c1112.png",
+    "Purrgis": "/assets/heroes/c1035.png",
+    "퍼지스": "/assets/heroes/c1035.png",
+    "Pyllis": "/assets/heroes/c3005.png",
+    "필리스": "/assets/heroes/c3005.png",
+    "Ragnvald": "/assets/heroes/c3164.png",
+    "랑발드": "/assets/heroes/c3164.png",
+    "Ram": "/assets/heroes/c1115.png",
+    "람": "/assets/heroes/c1115.png",
+    "Ran": "/assets/heroes/c1118.png",
+    "란": "/assets/heroes/c1118.png",
+    "Ras": "/assets/heroes/c1001.png",
+    "라스": "/assets/heroes/c1001.png",
+    "Ravi": "/assets/heroes/c1019.png",
+    "라비": "/assets/heroes/c1019.png",
+    "Ray": "/assets/heroes/c1090.png",
+    "레이": "/assets/heroes/c1090.png",
+    "Rem": "/assets/heroes/c1114.png",
+    "렘": "/assets/heroes/c1114.png",
+    "Remnant Violet": "/assets/heroes/c2074.png",
+    "잔영의 비올레토": "/assets/heroes/c2074.png",
+    "Renoa": "/assets/heroes/c1193.png",
+    "Requiem Roana": "/assets/heroes/c2102.png",
+    "Requiemroar": "/assets/heroes/c3075.png",
+    "레퀴엠로어": "/assets/heroes/c3075.png",
+    "Researcher Carrot": "/assets/heroes/c4051.png",
+    "연구자 캐롯": "/assets/heroes/c4051.png",
+    "Revna": "/assets/heroes/c3160.png",
+    "레브나": "/assets/heroes/c3160.png",
+    "Rhianna and Luciella": "/assets/heroes/c2185.png",
+    "Righteous Thief Roozid": "/assets/heroes/c4013.png",
+    "의적 루지드": "/assets/heroes/c4013.png",
+    "Rikoris": "/assets/heroes/c3034.png",
+    "리코리스": "/assets/heroes/c3034.png",
+    "Rima": "/assets/heroes/c3062.png",
+    "리마": "/assets/heroes/c3062.png",
+    "Rimuru": "/assets/heroes/c1121.png",
+    "리무루": "/assets/heroes/c1121.png",
+    "Rin": "/assets/heroes/c1054.png",
+    "링": "/assets/heroes/c1054.png",
+    "Rinak": "/assets/heroes/c1168.png",
+    "Riza Hawkeye": "/assets/heroes/c1136.png",
+    "리자 호크아이": "/assets/heroes/c1136.png",
+    "Roaming Warrior Leo": "/assets/heroes/c2029.png",
+    "방랑 용사 레오": "/assets/heroes/c2029.png",
+    "Roana": "/assets/heroes/c1102.png",
+    "로앤나": "/assets/heroes/c1102.png",
+    "Robin": "/assets/heroes/c1169.png",
+    "로빈": "/assets/heroes/c1169.png",
+    "Romann": "/assets/heroes/c1043.png",
+    "로만": "/assets/heroes/c1043.png",
+    "Roozid": "/assets/heroes/c3013.png",
+    "루지드": "/assets/heroes/c3013.png",
+    "Rose": "/assets/heroes/c1003.png",
+    "로제": "/assets/heroes/c1003.png",
+    "Roy Mustang": "/assets/heroes/c1135.png",
+    "로이 머스탱": "/assets/heroes/c1135.png",
+    "Ruele of Light": "/assets/heroes/c1022.png",
+    "Ruiza": "/assets/heroes/c1180.png",
+    "루이자": "/assets/heroes/c1180.png",
+    "Sage Baal & Sezan": "/assets/heroes/c2015.png",
+    "Salome": "/assets/heroes/c2184.png",
+    "Saria": "/assets/heroes/c1177.png",
+    "Savior Adin": "/assets/heroes/c4144.png",
+    "구원자 아딘": "/assets/heroes/c4144.png",
+    "Schniel": "/assets/heroes/c1060.png",
+    "School Nurse Yulha": "/assets/heroes/c2131.png",
+    "Schuri": "/assets/heroes/c1020.png",
+    "Sea Phantom Politis": "/assets/heroes/c2112.png",
+    "Sealed Eye Surin": "/assets/heroes/c6065.png",
+    "봉안의 수린": "/assets/heroes/c6065.png",
+    "Seaside Bellona": "/assets/heroes/c5071.png",
+    "해변의 벨로나": "/assets/heroes/c5071.png",
+    "Senya": "/assets/heroes/c1106.png",
+    "셰나": "/assets/heroes/c1106.png",
+    "Serene Purity Adin": "/assets/heroes/c4142.png",
+    "청현의 아딘": "/assets/heroes/c4142.png",
+    "Serila": "/assets/heroes/c1040.png",
+    "세릴라": "/assets/heroes/c1040.png",
+    "Setsuka": "/assets/heroes/c1176.png",
+    "Sez": "/assets/heroes/c1038.png",
+    "세즈": "/assets/heroes/c1038.png",
+    "Shadow Knight Pyllis": "/assets/heroes/c4005.png",
+    "흑기사 필리스": "/assets/heroes/c4005.png",
+    "Shadow Rose": "/assets/heroes/c2003.png",
+    "그림자 로제": "/assets/heroes/c2003.png",
+    "Shalltear": "/assets/heroes/c1157.png",
+    "샤르티아": "/assets/heroes/c1157.png",
+    "Sharun": "/assets/heroes/c1132.png",
+    "샤룬": "/assets/heroes/c1132.png",
+    "Shepherd Jena": "/assets/heroes/c4052.png",
+    "인도자 제나": "/assets/heroes/c4052.png",
+    "Shepherd of the Dark Diene": "/assets/heroes/c2076.png",
+    "Shooting Star Achates": "/assets/heroes/c2017.png",
+    "슈팅스타 아카테스": "/assets/heroes/c2017.png",
+    "Shuna": "/assets/heroes/c1123.png",
+    "슈나": "/assets/heroes/c1123.png",
+    "Sigret": "/assets/heroes/c1072.png",
+    "세크레트": "/assets/heroes/c1072.png",
+    "Silk": "/assets/heroes/c1004.png",
+    "실크": "/assets/heroes/c1004.png",
+    "Silver Blade Aramintha": "/assets/heroes/c2048.png",
+    "Silvertide Christy": "/assets/heroes/c4123.png",
+    "Sinful Angelica": "/assets/heroes/c2062.png",
+    "죄악의 안젤리카": "/assets/heroes/c2062.png",
+    "Sol": "/assets/heroes/c1092.png",
+    "솔": "/assets/heroes/c1092.png",
+    "Solitaria of the Snow": "/assets/heroes/c2111.png",
+    "설국의 솔리타리아": "/assets/heroes/c2111.png",
+    "Sonia": "/assets/heroes/c3104.png",
+    "소니아": "/assets/heroes/c3104.png",
+    "Specimen Sez": "/assets/heroes/c2038.png",
+    "실험체 세즈": "/assets/heroes/c2038.png",
+    "Specter Tenebria": "/assets/heroes/c2050.png",
+    "환영의 테네브리아": "/assets/heroes/c2050.png",
+    "Spirit Eye Celine": "/assets/heroes/c2103.png",
+    "Stark": "/assets/heroes/c1174.png",
+    "슈타르크": "/assets/heroes/c1174.png",
+    "Straze": "/assets/heroes/c1034.png",
+    "Successor Taeyou": "/assets/heroes/c2127.png",
+    "Summer Break Charlotte": "/assets/heroes/c5009.png",
+    "Summer's Disciple Alexa": "/assets/heroes/c4012.png",
+    "여름의 제자 알렉사": "/assets/heroes/c4012.png",
+    "Summertime Iseria": "/assets/heroes/c5024.png",
+    "남국의 이세리아": "/assets/heroes/c5024.png",
+    "Surin": "/assets/heroes/c1065.png",
+    "수린": "/assets/heroes/c1065.png",
+    "Suthan": "/assets/heroes/c3155.png",
+    "스단": "/assets/heroes/c3155.png",
+    "Sven": "/assets/heroes/c3015.png",
+    "스벤": "/assets/heroes/c3015.png",
+    "Swift Flagbearer Sigret": "/assets/heroes/c5072.png",
+    "Sylvan Sage Vivian": "/assets/heroes/c2088.png",
+    "숲의 현자 비비안": "/assets/heroes/c2088.png",
+    "Tactical Archetype Coli": "/assets/heroes/c5033.png",
+    "Taeyou": "/assets/heroes/c1127.png",
+    "태유": "/assets/heroes/c1127.png",
+    "Talaz": "/assets/heroes/c3152.png",
+    "탈라즈": "/assets/heroes/c3152.png",
+    "Talia": "/assets/heroes/c3154.png",
+    "탈리아": "/assets/heroes/c3154.png",
+    "Tamarinne": "/assets/heroes/c1067.png",
+    "타마린느": "/assets/heroes/c1067.png",
+    "Taranor Guard": "/assets/heroes/c3032.png",
+    "타라노르 근위부대원": "/assets/heroes/c3032.png",
+    "Taranor Royal Guard": "/assets/heroes/c3002.png",
+    "타라노르 왕궁병사": "/assets/heroes/c3002.png",
+    "Tempest Surin": "/assets/heroes/c2065.png",
+    "풍운의 수린": "/assets/heroes/c2065.png",
+    "Tenebria": "/assets/heroes/c1050.png",
+    "테네브리아": "/assets/heroes/c1050.png",
+    "Tidal Rift Elvira": "/assets/heroes/c2148.png",
+    "Tieria": "/assets/heroes/c3021.png",
+    "디에리아": "/assets/heroes/c3021.png",
+    "Top Model Luluca": "/assets/heroes/c2082.png",
+    "Tori": "/assets/heroes/c1171.png",
+    "Troublemaker Crozet": "/assets/heroes/c2036.png",
+    "무법자 크로제": "/assets/heroes/c2036.png",
+    "Twisted Eidolon Kayron": "/assets/heroes/c2023.png",
+    "뒤틀린 망령 카일론": "/assets/heroes/c2023.png",
+    "Tywin": "/assets/heroes/c1042.png",
+    "타이윈": "/assets/heroes/c1042.png",
+    "Unbound Knight Arowell": "/assets/heroes/c4004.png",
+    "Uncharted Pioneer Politis": "/assets/heroes/c5112.png",
+    "Urban Shadow Choux": "/assets/heroes/c2101.png",
+    "Verdant Adin": "/assets/heroes/c4143.png",
+    "신록의 아딘": "/assets/heroes/c4143.png",
+    "Veronica": "/assets/heroes/c1150.png",
+    "Victorika": "/assets/heroes/c1166.png",
+    "빅토리카": "/assets/heroes/c1166.png",
+    "Vigilante Leader Glenn": "/assets/heroes/c4103.png",
+    "자경단장 글렌": "/assets/heroes/c4103.png",
+    "Vildred": "/assets/heroes/c1007.png",
+    "Violet": "/assets/heroes/c1074.png",
+    "비올레토": "/assets/heroes/c1074.png",
+    "Vivian": "/assets/heroes/c1088.png",
+    "비비안": "/assets/heroes/c1088.png",
+    "Wanda": "/assets/heroes/c3065.png",
+    "완다": "/assets/heroes/c3065.png",
+    "Wanderer Silk": "/assets/heroes/c2004.png",
+    "Wandering Prince Cidd": "/assets/heroes/c6014.png",
+    "떠돌이 왕자 시더": "/assets/heroes/c6014.png",
+    "Watcher Schuri": "/assets/heroes/c2020.png",
+    "주시자 슈리": "/assets/heroes/c2020.png",
+    "Westwind Executioner Schuri": "/assets/heroes/c6020.png",
+    "서풍의 처형자 슈리": "/assets/heroes/c6020.png",
+    "Wild Angara": "/assets/heroes/m0171.png",
+    "야생 앙카라": "/assets/heroes/m0171.png",
+    "Witch of the Mere Tenebria": "/assets/heroes/c6050.png",
+    "Wretched Rose": "/assets/heroes/c6003.png",
+    "비탄의 로제": "/assets/heroes/c6003.png",
+    "Yoonryoung": "/assets/heroes/c3134.png",
+    "윤령": "/assets/heroes/c3134.png",
+    "Young Senya": "/assets/heroes/c1162.png",
+    "Yufine": "/assets/heroes/c1016.png",
+    "유피네": "/assets/heroes/c1016.png",
+    "Yulha": "/assets/heroes/c1131.png",
+    "Yuna": "/assets/heroes/c1030.png",
+    "유나": "/assets/heroes/c1030.png",
+    "Zahhak": "/assets/heroes/c1119.png",
+    "자하크": "/assets/heroes/c1119.png",
+    "Zealot Carmainerose": "/assets/heroes/c4071.png",
+    "전도자 카마인로즈": "/assets/heroes/c4071.png",
+    "Zeno": "/assets/heroes/c1083.png",
+    "제노": "/assets/heroes/c1083.png",
+    "Zerato": "/assets/heroes/c1010.png",
+    "제라토": "/assets/heroes/c1010.png",
+    "Zio": "/assets/heroes/c1133.png",
+    "ae-GISELLE": "/assets/heroes/c1138.png",
+    "ae-지젤": "/assets/heroes/c1138.png",
+    "ae-KARINA": "/assets/heroes/c1137.png",
+    "ae-카리나": "/assets/heroes/c1137.png",
+    "ae-NINGNING": "/assets/heroes/c1140.png",
+    "ae-닝닝": "/assets/heroes/c1140.png",
+    "ae-WINTER": "/assets/heroes/c1139.png",
+    "ae-윈터": "/assets/heroes/c1139.png",
+    "Bunny Girl Great Detective Moro": "/assets/heroes/c2187.png",
+    "Bunny Girl Mafia Yufine": "/assets/heroes/c7016.png",
+    "Bunny Girl Maid Cecilia": "/assets/heroes/c5002.png",
+    "Psyche": "/assets/heroes/c2188.png",
+    "최강 모델 루루카": "/assets/heroes/c2082.png",
+    "진혼의 로앤나": "/assets/heroes/c2102.png"
+  },
+  "sets": {
+    "생명": "/assets/sets/sethealth.png",
+    "방어": "/assets/sets/setdefense.png",
+    "공격": "/assets/sets/setattack.png",
+    "속도": "/assets/sets/setspeed.png",
+    "치명": "/assets/sets/setcritical.png",
+    "적중": "/assets/sets/sethit.png",
+    "파멸": "/assets/sets/setdestruction.png",
+    "흡혈": "/assets/sets/setlifesteal.png",
+    "반격": "/assets/sets/setcounter.png",
+    "저항": "/assets/sets/setresist.png",
+    "협공": "/assets/sets/setunity.png",
+    "분노": "/assets/sets/setrage.png",
+    "면역": "/assets/sets/setimmunity.png",
+    "관통": "/assets/sets/setpenetration.png",
+    "복수": "/assets/sets/setrevenge.png",
+    "상처": "/assets/sets/setinjury.png",
+    "수호": "/assets/sets/setprotection.png",
+    "격류": "/assets/sets/settorrent.png",
+    "역습": "/assets/sets/setreversal.png",
+    "응수": "/assets/sets/setriposte.png",
+    "개전": "/assets/sets/setwarfare.png",
+    "추격": "/assets/sets/setpursuit.png",
+    "약화": "/assets/sets/setweakening.png",
+    "혼신": "/assets/sets/setfervor.png"
+  },
+  "ocr_sets": {
+    "생명": "/assets/ocr_sets/sethealth.png",
+    "방어": "/assets/ocr_sets/setdefense.png",
+    "공격": "/assets/ocr_sets/setattack.png",
+    "속도": "/assets/ocr_sets/setspeed.png",
+    "치명": "/assets/ocr_sets/setcritical.png",
+    "적중": "/assets/ocr_sets/sethit.png",
+    "파멸": "/assets/ocr_sets/setdestruction.png",
+    "흡혈": "/assets/ocr_sets/setlifesteal.png",
+    "반격": "/assets/ocr_sets/setcounter.png",
+    "저항": "/assets/ocr_sets/setresist.png",
+    "협공": "/assets/ocr_sets/setunity.png",
+    "분노": "/assets/ocr_sets/setrage.png",
+    "면역": "/assets/ocr_sets/setimmunity.png",
+    "관통": "/assets/ocr_sets/setpenetration.png",
+    "복수": "/assets/ocr_sets/setrevenge.png",
+    "상처": "/assets/ocr_sets/setinjury.png",
+    "수호": "/assets/ocr_sets/setprotection.png",
+    "격류": "/assets/ocr_sets/settorrent.png",
+    "역습": "/assets/ocr_sets/setreversal.png",
+    "응수": "/assets/ocr_sets/setriposte.png",
+    "개전": "/assets/ocr_sets/setwarfare.png",
+    "추격": "/assets/ocr_sets/setpursuit.png",
+    "약화": "/assets/ocr_sets/setweakening.png",
+    "혼신": "/assets/ocr_sets/setfervor.png"
+  },
+  "slots": {
+    "무기": "/assets/slots/gearweapon.png",
+    "투구": "/assets/slots/gearhelmet.png",
+    "갑옷": "/assets/slots/geararmor.png",
+    "목걸이": "/assets/slots/gearnecklace.png",
+    "반지": "/assets/slots/gearring.png",
+    "신발": "/assets/slots/gearboots.png"
+  },
+  "stats": {
+    "공격력": "/assets/stats/statatk.png",
+    "공격력%": "/assets/stats/statatkpercent.png",
+    "방어력": "/assets/stats/statdef.png",
+    "방어력%": "/assets/stats/statdefpercent.png",
+    "생명력": "/assets/stats/stathp.png",
+    "생명력%": "/assets/stats/stathppercent.png",
+    "속도": "/assets/stats/statspd.png",
+    "치명확률%": "/assets/stats/statcr.png",
+    "치명피해%": "/assets/stats/statcd.png",
+    "효과적중%": "/assets/stats/stateff.png",
+    "효과저항%": "/assets/stats/statres.png"
+  },
+  "stats_on_light": {
+    "공격력": "/assets/stats_on_light/statatk.png",
+    "공격력%": "/assets/stats_on_light/statatkpercent.png",
+    "방어력": "/assets/stats_on_light/statdef.png",
+    "방어력%": "/assets/stats_on_light/statdefpercent.png",
+    "생명력": "/assets/stats_on_light/stathp.png",
+    "생명력%": "/assets/stats_on_light/stathppercent.png",
+    "속도": "/assets/stats_on_light/statspd.png",
+    "치명확률%": "/assets/stats_on_light/statcr.png",
+    "치명피해%": "/assets/stats_on_light/statcd.png",
+    "효과적중%": "/assets/stats_on_light/stateff.png",
+    "효과저항%": "/assets/stats_on_light/statres.png"
+  },
+  "source": {
+    "official": {
+      "sections": [
+        "heroes",
+        "sets"
+      ],
+      "heroes": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/",
+      "sets": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/",
+      "pages": [
+        "https://epic7.onstove.com/ko/gg/herorecord",
+        "https://epic7.onstove.com/ko/guide/wearingStatus"
+      ]
+    },
+    "fribbels": {
+      "sections": [
+        "ocr_sets",
+        "slots",
+        "stats",
+        "stats_on_light"
+      ],
+      "repository": "https://github.com/fribbels/Fribbels-Epic-7-Optimizer",
+      "commit": "4e2f6a04041ee20dcc2b534be6ff19d3d4876065",
+      "mapping": "https://github.com/fribbels/Fribbels-Epic-7-Optimizer/blob/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/js/lib/assets.js",
+      "reason": "No official web source publishes stat or equipment-slot icons. These and ocr_sets are the overview OCR's in-game recognition templates.",
+      "license_status": "No root repository license or explicit artwork redistribution license found at this commit."
+    },
+    "hero_mapping": "Base stats, optimizer names, hero registry, and hero guide joined by hero code",
+    "artwork_rights": "Epic Seven game artwork belongs to Smilegate / Super Creative. Official availability does not by itself grant redistribution permission.",
+    "notes": "Files are bundled unchanged. Fonts and third-party dependency licenses are not artwork licenses."
+  },
+  "files": {
+    "/assets/heroes/c2125.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2125_s.png",
+      "sha256": "5bd80a1b05bdfe5c779d2f1f104d0b6e8c731f8ca88e51cccff7b772583d9852",
+      "bytes": 7320,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2001.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2001_s.png",
+      "sha256": "42a2677fdaaef5f6ea0d23d79a4e130680a6db8821d1725895b8e3917bc1b55f",
+      "bytes": 8712,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2002.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2002_s.png",
+      "sha256": "5642a45c5dd235d41cd16843e7154762ce5787647376fb54c5c8ad85d1362fd2",
+      "bytes": 7757,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2181.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2181_s.png",
+      "sha256": "9ba9fd5e12ed56ff63385b096e2ed4e39bfb843e5103ff2f787da8a31011cc98",
+      "bytes": 9063,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6037.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6037_s.png",
+      "sha256": "e8d85197cc3cc389fefe5350e4609173ae47799bc98d8897815cd15506792393",
+      "bytes": 8367,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2101.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2101_s.png",
+      "sha256": "05d61c456edeb280b9c63c686f976632b75879e25b4bfef4e967ff178ae23dfd",
+      "bytes": 8202,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1193.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1193_s.png",
+      "sha256": "3004271e646f0f034b228cddb47b982b1ec36ec806675e2b51baa86092d5b88b",
+      "bytes": 9847,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1168.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1168_s.png",
+      "sha256": "f953c7ace6fa6dcc8619e1917568edd303abc6c1f03444304ef3a78198c08bf5",
+      "bytes": 9298,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1046.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1046_s.png",
+      "sha256": "4035a3a2adb76a5f65b3f3e71041d56fb6d898a0b978a4c9865e449843b87566",
+      "bytes": 9440,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2185.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2185_s.png",
+      "sha256": "a125deb15a34b000ae7effec8431b6a99da4d8fa2d74fe35c64b6fb7372ef0e0",
+      "bytes": 8768,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2186.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2186_s.png",
+      "sha256": "8290dc626170759a537366b662756d5c361119dee42719a7429c5c6993d3951f",
+      "bytes": 8751,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1089.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1089_s.png",
+      "sha256": "0da6014cc78533f672ed912ef8be42a6a2c06393b79f1326f773b0d9b82dcf35",
+      "bytes": 8648,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2049.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2049_s.png",
+      "sha256": "616f74ca5ad2b76cea81859a3a968ad81d1f17b09748c0ef0451448bb708766d",
+      "bytes": 8997,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1191.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1191_s.png",
+      "sha256": "545e85896562d0a996db03f32b64fc026602fbbd11b3920a774bcbe3efa349f1",
+      "bytes": 9803,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1104.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1104_s.png",
+      "sha256": "2ca720db9e4871176295f4f315255e4abdf7cbc9962065ed097df373a75926ea",
+      "bytes": 8289,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6017.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6017_s.png",
+      "sha256": "a89f0268d1cb7f93b770235038e12ac50e8dd02a2ae3ed90eb3dd52a2eb9b105",
+      "bytes": 7892,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5112.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5112_s.png",
+      "sha256": "32b4f9a1c66c48fcfb055effded4bf95a6da39fad220b316c32f05dc08aa89b2",
+      "bytes": 8872,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2112.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2112_s.png",
+      "sha256": "be718507cacd84d9e345254e3dad48ce438974cd6c46b5aa687c805c7e4a8cf5",
+      "bytes": 8821,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2128.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2128_s.png",
+      "sha256": "dee50d1b992232bd62509044a7cd7464cf9492c1df0ba90756ab69c2e7f2c4a5",
+      "bytes": 7774,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2004.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2004_s.png",
+      "sha256": "dd2b75b94368670393777f77c1ab9fadc0d8fd6d78b243b344730448836a7e2e",
+      "bytes": 9180,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2048.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2048_s.png",
+      "sha256": "b232b1b74077aa0406a5b1cac82f7bec828ac85f9bec6228494e35d1aba02d27",
+      "bytes": 8050,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1150.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1150_s.png",
+      "sha256": "7d499a08142fdebede886dab9223987c88aaed1a3fc8d8747d06dd937d71f4e7",
+      "bytes": 8883,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1117.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1117_s.png",
+      "sha256": "58b184a2c782476cb5e79133165334d6546216ce7c8123bbc04ee795af359675",
+      "bytes": 9117,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2131.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2131_s.png",
+      "sha256": "fa61f39dfdb9ca6b906419944eadcec2cd9f1ff7411d2544dd1ec17e385421b5",
+      "bytes": 8868,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6024.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6024_s.png",
+      "sha256": "5b3ffea76de12b0c5b0cd14144e87021937937fdf2835e6e5d5b9fca065ae8a9",
+      "bytes": 8601,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2046.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2046_s.png",
+      "sha256": "555e2f7e19d3457e548c4567c218aaf65ee214d8031132ff670fd93a9268a4f8",
+      "bytes": 8718,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1007.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1007_s.png",
+      "sha256": "16c13b7d3825e2722b0fe00c62e64033fcffd5c6a4f55484cb8b33bcb6da9b64",
+      "bytes": 8548,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1022.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1022_s.png",
+      "sha256": "6b60932f4a7196207c487f5612f7bb6c21f90984bdc1dd6dfa6d98b8d4daf8d2",
+      "bytes": 8798,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2080.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2080_s.png",
+      "sha256": "7bf7cbc14b2dd3261a5b638240639ed52246bd9c541152b237dff612e7fcdffc",
+      "bytes": 8797,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1177.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1177_s.png",
+      "sha256": "b1d4b275fe11c96e3c954e13ad152d5c3c65499611afb91139b1a9267cfdab8b",
+      "bytes": 8300,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2053.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2053_s.png",
+      "sha256": "82f051ce72043171e2d468413f56ea9bc1cc365a12a64961b2bc43a99a0c60f8",
+      "bytes": 9229,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2079.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2079_s.png",
+      "sha256": "84e2978b0d59b6d54518002116adcb0e47b4c8ab5a97dbbea739e3fcf626fd46",
+      "bytes": 8608,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2184.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2184_s.png",
+      "sha256": "f8a92cac58a03f0901b856ac32035cb26010e99ddd47246e60b62f7d4eab0c14",
+      "bytes": 9153,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1176.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1176_s.png",
+      "sha256": "14565ecd696058a85178dea554af09cdbf9ccc29d997b969db8817de96394ad6",
+      "bytes": 8443,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1103.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1103_s.png",
+      "sha256": "23ff080eb0d7079884e252fc383874186c6073e52fd82a97d0cfe4b90de4e30f",
+      "bytes": 8061,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1060.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1060_s.png",
+      "sha256": "7d0883f8464e90fa27f1f7461dae0f0a1a43e3787fa50b7359646600619d58a7",
+      "bytes": 8597,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1020.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1020_s.png",
+      "sha256": "63130f277967ddc10a35ca30bf4f175a56eb42ad93fb15918bf49f379f25a065",
+      "bytes": 7987,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1034.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1034_s.png",
+      "sha256": "4e938a9abcc4f218139caf36238b0bd5a94927404fcd9f6fd8632eff0649ab48",
+      "bytes": 9078,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2066.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2066_s.png",
+      "sha256": "b1ba3c264c608cb4659f2b138cf19d9e6800f3e1cdd680ab983708817d596a71",
+      "bytes": 8755,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2016.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2016_s.png",
+      "sha256": "569a0aff47fe033e4470096350552cd9137facbdbc373555b1b54f6f6e5b8bd2",
+      "bytes": 8968,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5147.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5147_s.png",
+      "sha256": "ce743a8684c23d702fdda48a4dc4e0a5e0fd14e1d44c95581be25cf5cefeb30d",
+      "bytes": 9058,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5175.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5175_s.png",
+      "sha256": "c18f2892d189f3485bbeae211d92ecd69a9915d5ecc8240be33959e39df6881e",
+      "bytes": 7929,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1143.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1143_s.png",
+      "sha256": "f35a7f1630547abd3c030954ec97641b4abceb40084c38258876dec33fb651d4",
+      "bytes": 8348,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1179.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1179_s.png",
+      "sha256": "69ed5fa1b5d79b902c5f52629510ccd864e6c389461f812892a6f709b62481e3",
+      "bytes": 9547,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2076.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2076_s.png",
+      "sha256": "143e057686264e24b3db45b7bcde856a922429595a64807b9de033555f450cc8",
+      "bytes": 8015,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2012.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2012_s.png",
+      "sha256": "f96c82bbc68af79df97c33f8141bc83a58f870041868af05e56622105f69a9c9",
+      "bytes": 9102,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1162.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1162_s.png",
+      "sha256": "6449eb6d4d182ab408b17d180449e6b3dfefded100d7c8f964670e545e578ee8",
+      "bytes": 8348,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2009.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2009_s.png",
+      "sha256": "1efd38ed0fb32bf57bdefc3419fb139f7bd4c291eff4104e620154c14e9aa763",
+      "bytes": 9273,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1183.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1183_s.png",
+      "sha256": "5a289178d6123a65dad15674b33ad5fadd79fe4e18279e063e3c6056e317246c",
+      "bytes": 9316,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1091.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1091_s.png",
+      "sha256": "02c1cd6e2aa141f6a5e07b7b8dcd78d7f5547c2dd900c75db1ed79afe9ab7074",
+      "bytes": 8480,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1148.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1148_s.png",
+      "sha256": "cc270ed0dcc7fdfb2035749162fbb1850e77a729127abd86207c6f475d3a0712",
+      "bytes": 8803,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5009.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5009_s.png",
+      "sha256": "03bd6c62e6df41035433995b0ed23afb577ae85e624d1a005c7ca8309dcb03e8",
+      "bytes": 8273,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5069.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5069_s.png",
+      "sha256": "e8253c32156cd3be37fba9f34cdc090c1b4c497b40f48b0b24b32a77eae4f737",
+      "bytes": 8251,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2103.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2103_s.png",
+      "sha256": "cee40f77f0dcbc2c110730a22d73b4696bddb2e7963325cbeb87c96e156cc642",
+      "bytes": 8486,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5190.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5190_s.png",
+      "sha256": "2cdc549664c504947acd42a372945573ba83107c847626cc731cb698a9546e70",
+      "bytes": 8621,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2132.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2132_s.png",
+      "sha256": "f2fd00180d8e549faf41a4eb94f93b38b04c03f85a0e38fd575786bb167d19e2",
+      "bytes": 8530,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1131.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1131_s.png",
+      "sha256": "5c69d55bae1aa88477b3c476fe6be943a9a8e6130a83b168d6cc4717fbdeeec8",
+      "bytes": 7751,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4123.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4123_s.png",
+      "sha256": "0ed964c48a2a65b8a0d204f85674b59bed3fe64a5928d980ba992a9b04b744c9",
+      "bytes": 8019,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5128.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5128_s.png",
+      "sha256": "8974840ff5a11f5d39866ca94f8c28fdc9ba3b1098a4587e3f9f30348abb0749",
+      "bytes": 8369,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1182.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1182_s.png",
+      "sha256": "c0f18667b2d17d75a74fe71ab98c64683da660a6d40fbc42084cbc678cb43a85",
+      "bytes": 8449,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2071.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2071_s.png",
+      "sha256": "0762e0705799eab252f1dee587217fb3163cfe0c488397cbac8c09cfe902f4c2",
+      "bytes": 8049,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4004.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4004_s.png",
+      "sha256": "3b8298b31259933a84c2b11bed3e81bee22ae82e78604db1a1c3cfde6afef339",
+      "bytes": 8898,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2102.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2102_s.png",
+      "sha256": "318847279d01395836b34620282d75be9e290f12178c1a9f573eb30f40f048b0",
+      "bytes": 9002,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2024.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2024_s.png",
+      "sha256": "30733007f039b3626a9614f1b201468b9d5ca32a23c05e426d322ad6915e98b2",
+      "bytes": 8764,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5033.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5033_s.png",
+      "sha256": "b733c2cdc424775724abe76596666ffdfe835c74a6837549ebba97ba25249325",
+      "bytes": 9003,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4158.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4158_s.png",
+      "sha256": "677ed9bfbc7f38a070c86bf678b8d68304ee8a18adf5c9498cf647b3aad15727",
+      "bytes": 7530,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2124.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2124_s.png",
+      "sha256": "ea24f9e8d2674e10d58072d7f9ab585ad32855cb5c15efcdd0afb205d8191a1a",
+      "bytes": 28517,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5154.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5154_s.png",
+      "sha256": "36043acf72a0ac6f20f87b12f77c659a7ac13493fbc71afe9d7afb8f3a853481",
+      "bytes": 8523,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1133.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1133_s.png",
+      "sha256": "5aa722eff569597273a05f5ae66d33f6d01da6a902483fa119c478a784491260",
+      "bytes": 8016,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2007.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2007_s.png",
+      "sha256": "df7c0da907e7c2c50cf9b5c93ce06552eb40b564aa3b9c92711b6ea1704ef209",
+      "bytes": 9596,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2113.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2113_s.png",
+      "sha256": "942dbfad8b0ed8dbde3a3e690bfaa6d25d428d60821637ac9f6749c73a47062e",
+      "bytes": 26417,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6005.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6005_s.png",
+      "sha256": "9f1c8f52e5e726bff5c25b576909860328210700c10cbd2fe27cd78e2306c733",
+      "bytes": 9189,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2082.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2082_s.png",
+      "sha256": "d64eb925e5956b78c197059f88291ac21759488c09edaf9037ab18f2d74215ce",
+      "bytes": 8704,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5111.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5111_s.png",
+      "sha256": "72de49392cc048b7079304c2ab4ef5cdfe3a5f1db43c4ed2c1b4f04838cd241c",
+      "bytes": 8671,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4025.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4025_s.png",
+      "sha256": "187c96c2086b5f61d8be71e35760c8b75a6126b17283e674c63fc1db82948d01",
+      "bytes": 8128,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1073.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1073_s.png",
+      "sha256": "088f683b7060777b00e7657221315b93680e80e4f0ce7bf584628b3b3dff65a2",
+      "bytes": 7847,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5072.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5072_s.png",
+      "sha256": "97d3ad0d569aacbab5f17165120b9cd2bb7051cbc7a3db1734eb403cb70b065f",
+      "bytes": 8516,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1171.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1171_s.png",
+      "sha256": "53928ef2f8fbd1db65a4d8d82538729dd516c39f603fe033000f8ca5977a16f2",
+      "bytes": 27253,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2148.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2148_s.png",
+      "sha256": "c06e1c7d29d087ed496e78c89e1321a09abbeee59104c4eb31f1c3aeaa2c1779",
+      "bytes": 8633,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1173.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1173_s.png",
+      "sha256": "9dcf25040e94b5388eadae74e11d4428f2b2523dbdb5c63f35a186d35eabbbcf",
+      "bytes": 26711,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1112.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1112_s.png",
+      "sha256": "a8b53fd2f8c42964ef19391f76d800fed15c00a1a3e905cfcee19c37101913bc",
+      "bytes": 8934,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2129.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2129_s.png",
+      "sha256": "9f2b9698add73604ba657a53c6caa446b92916ab94150fdf886b260a41321081",
+      "bytes": 8402,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1163.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1163_s.png",
+      "sha256": "64c322b4941c6f64a43bef21f145b11ef56b7909abd307281cd78ae8e95d1a79",
+      "bytes": 8006,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1172.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1172_s.png",
+      "sha256": "a3454b269259182bbdfee04c1363891b1f7ff4b838f6d0fa74e340e614b760b1",
+      "bytes": 7732,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1192.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1192_s.png",
+      "sha256": "ccc9a66597dd4996dff09469576d06ba3e2ccdc6eceb5e3b850d44855d5f3889",
+      "bytes": 9716,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1153.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1153_s.png",
+      "sha256": "6743f851f1a32d26c90408f76051fd25551e655fae3b4cc7ba43ebe84cc03ce4",
+      "bytes": 9012,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5110.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5110_s.png",
+      "sha256": "4b0469d1fcbffbcb26fb01b3986a13638a48929e374d9fd3381c18a395fd2d42",
+      "bytes": 8549,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2110.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2110_s.png",
+      "sha256": "131f18b16215789cb32bd95708801dcc5b2a85eb78a2464f5e2effd8c9857eaa",
+      "bytes": 8061,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1178.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1178_s.png",
+      "sha256": "6b9bbe36dd4f3d1775e685bb4319dde34cedf282dc6d75181f56fe0d2aa26dc2",
+      "bytes": 9242,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2015.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2015_s.png",
+      "sha256": "fe00556d041fcd662b7105310f53c2572f6bf59a198c454d48f86050c4892eaa",
+      "bytes": 8446,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6050.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6050_s.png",
+      "sha256": "7e7103b0ffcdc2e0ca42a5bf972e6c1d9bf19fd2ff3326207ec24004adccf48c",
+      "bytes": 8916,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2008.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2008_s.png",
+      "sha256": "8f8aad59a5324ab21774a171515d1a759f86174209391253b54dc4fea556b2b1",
+      "bytes": 7707,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5046.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5046_s.png",
+      "sha256": "621484d7bb890476c819f7dcfeac6f850478e854491b5e58d339750dc91d8fc6",
+      "bytes": 9251,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2127.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2127_s.png",
+      "sha256": "2c87ecd55076f55d2ba62a2a5a4d3b5debf4d47aee3440aa1cd8a88cb9d6d757",
+      "bytes": 7895,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c7016.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c7016_s.png",
+      "sha256": "82af54e4cc1186cfb952ca4494b70870e82757326c70be5b5533d3e04ed40c24",
+      "bytes": 10154,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2187.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2187_s.png",
+      "sha256": "95286b9ba9d8bc33c3787acc0a8ea23c23b5ba79ca6a75593008460a9cd6f088",
+      "bytes": 10526,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5002.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5002_s.png",
+      "sha256": "7bcb965952abf92367cd98bb8961976066684ca3daeb3da4e96c04e047788863",
+      "bytes": 8207,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2188.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2188_s.png",
+      "sha256": "c3d1593d0103aaddb21dd3cf8c784a59898afc7b99bf0dbdd49abc7901af605e",
+      "bytes": 10050,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1144.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1144_s.png",
+      "sha256": "d09931d50b0565a842b38f998e172bd37db22cad019ec76777cca3bdf625d229",
+      "bytes": 8276,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1017.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1017_s.png",
+      "sha256": "a8fb1a702bb580d9f78aea5baac02448a74c753bca4f9c02c9144547a55d3ab5",
+      "bytes": 7970,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3143.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3143_s.png",
+      "sha256": "fa0c87bf1eaba0ab12a7f409fa82917e659439a1ab0d2b404157d6343194e99e",
+      "bytes": 8024,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3043.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3043_s.png",
+      "sha256": "09b43ee62d361742f539cd3b915dcf1cc4f16697c3fa1c847dcfb81e37d08cce",
+      "bytes": 7854,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5001.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5001_s.png",
+      "sha256": "3b6f7b02f3eec5bbbe606c1827f5ca7db10808edcfbf68434599fe425c257e33",
+      "bytes": 8293,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3105.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3105_s.png",
+      "sha256": "ceeb972fb9f97a0042c5759c8d0340ecd166864927d8b812ac6d85e1d0f623b5",
+      "bytes": 8379,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4105.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4105_s.png",
+      "sha256": "2886697843f6be7b83249ede1f0b0ef9121b203919a03dfbb11cd7a3b5721157",
+      "bytes": 7753,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3093.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3093_s.png",
+      "sha256": "bfdb9fc56bb677063a034fc8f6d05d32e7ea678c0412dba88e218b3474324257",
+      "bytes": 7218,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1155.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1155_s.png",
+      "sha256": "c02f023d9f9a548e3a59ccc8ce3ae36bd85a022d327e3d41157bbb934b327fac",
+      "bytes": 8343,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1018.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1018_s.png",
+      "sha256": "b13cce77b94b68680f5b7e2353df6e7d5ffa4e1abbdee634ff6a05646e3da77e",
+      "bytes": 8112,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1156.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1156_s.png",
+      "sha256": "a4be9b0e39ac7c53bd6c83daefc5105921ead10860dd0ab9ec892401be1e9994",
+      "bytes": 8369,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1100.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1100_s.png",
+      "sha256": "90539fa5f68c89b49d1dbdbf580cfbd8eb8727e265395263cb275065c270f348",
+      "bytes": 8470,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3012.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3012_s.png",
+      "sha256": "dfa4df48decbb33072d58b6392c5265f54b7f6a359a03083e4153cb3ac5a76ae",
+      "bytes": 8330,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4065.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4065_s.png",
+      "sha256": "be28b016a9ccb3da5b0c6097d717de481f835bc264cb2bdb48dc620825420014",
+      "bytes": 8986,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2042.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2042_s.png",
+      "sha256": "145c63b9db9333e82ba3e592987357bfde9ff3a54d7bad6c62a383605bf51771",
+      "bytes": 9201,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3158.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3158_s.png",
+      "sha256": "70e4cc656ba9880ea57e2ad04e2d6f9f6f9f34fc77b16f2a5b7497e822fd9653",
+      "bytes": 7858,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6062.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6062_s.png",
+      "sha256": "c91bc51529470a447202c3384520337afd96a41136be6aac6652f08e1c6ae3d5",
+      "bytes": 8888,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4042.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4042_s.png",
+      "sha256": "3f0fc00f604c14fa20ea6e6ae7207cbe860116e092000a76b18bcf9fd1653547",
+      "bytes": 8621,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1062.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1062_s.png",
+      "sha256": "1bfb9b65bc40e634299fe21da9e008ec54acb7f362db62ec52462986523c7694",
+      "bytes": 8681,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2019.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2019_s.png",
+      "sha256": "5983c6ef6dd5f5035913deab5654acc509c8785c37911ef30c1e66eb91a062c8",
+      "bytes": 8719,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1048.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1048_s.png",
+      "sha256": "094af1edd3cdf6577eb67b72ba3f0ba9d9cbe205752173f248367dcc958d9bae",
+      "bytes": 8267,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5004.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5004_s.png",
+      "sha256": "9bc7fc316a07295134f6ee85386f7fae4738886b3b7cf072866ef0cdabe51caa",
+      "bytes": 9018,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2099.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2099_s.png",
+      "sha256": "d22e1ae3344b51f4cb081532c55dbffdbefe7fb24fbc93f7dcf3ca5a19ab1df6",
+      "bytes": 7906,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1129.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1129_s.png",
+      "sha256": "6d17c9ebf86666399c4ce9210dccf3bc6ee9092322a0fa1230369a8d83380607",
+      "bytes": 8398,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1008.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1008_s.png",
+      "sha256": "b5e126f9a6ab4d005e5fadbac6f8d152d05b27192f1d1d16796e589a1bfef63e",
+      "bytes": 8519,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3004.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3004_s.png",
+      "sha256": "7eca7a61511414a221417af65d4b6f35067cbbf9cb60a23e0b5dbb7fbcafa9f6",
+      "bytes": 8947,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1124.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1124_s.png",
+      "sha256": "735da1b20ffb0f825f2fbeaa5b5b19c305518054cb4fcf22a0a098fe73e63b8e",
+      "bytes": 8671,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2013.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2013_s.png",
+      "sha256": "e3f7fe70580149badfbf8b56c8810c58c447150e78082c5e31834f50256b4c8a",
+      "bytes": 8578,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2014.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2014_s.png",
+      "sha256": "b4195f72f1599e94e94f7f5015dc69937640558e83990faff4864c04ff8406d3",
+      "bytes": 8422,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2033.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2033_s.png",
+      "sha256": "eab78684d06a86f6bf4741904b8d3c94d3aa17c664b575dea6b33322bf5ccf0b",
+      "bytes": 8493,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2091.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2091_s.png",
+      "sha256": "0c137037e8ebb5552ece82112e3f825b70cd6259d01b5b72d5b0fd198979483e",
+      "bytes": 8187,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2031.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2031_s.png",
+      "sha256": "0c109ccbcf2f3b487d9ce6b187890857059dc7433c922f9087691654876486ca",
+      "bytes": 8223,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3031.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3031_s.png",
+      "sha256": "4f0c6fcac1fa8cedb09e0c87571aaabce3e31b2ef74a00266a856a99049f4395",
+      "bytes": 8942,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1015.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1015_s.png",
+      "sha256": "3afe13081e332d5391938730864214d24279f66782874c171b8bfb1c2fcf75ff",
+      "bytes": 7874,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6008.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6008_s.png",
+      "sha256": "8af877d24d8696667df6a6432211af9db18c95478800a620e540566e670e2219",
+      "bytes": 8623,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1093.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1093_s.png",
+      "sha256": "5ab595be887109fdb69cce37e08e4174ee807cbe5cead42629a27e3b68edd360",
+      "bytes": 8530,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1053.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1053_s.png",
+      "sha256": "1b375acd942f244f853ea7e34c67422f0b8e2b3c015c179c236134066c1bd326",
+      "bytes": 9029,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3006.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3006_s.png",
+      "sha256": "fe751c5e6f1a8311b13224ef967c24f36ef7e95e61e70d0c5765c13fcbc10422",
+      "bytes": 8248,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3095.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3095_s.png",
+      "sha256": "1b2481827bd3a32d2526da700ca85b78af20352260f98364e909ba515e2ec6b3",
+      "bytes": 8165,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1141.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1141_s.png",
+      "sha256": "ec9a70f23a43f178c7e3de01457bea5e682f2f5af9f925b3441bc3aef0b43500",
+      "bytes": 8444,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1071.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1071_s.png",
+      "sha256": "0f8715b48cea430d3df37fe4f53cb9fca9d3169156a964236b6725b6f534caca",
+      "bytes": 8990,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2043.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2043_s.png",
+      "sha256": "ea946a2ce9a91eed5495182189e335d07084b5b55e93a5a9d2a9169840a9077b",
+      "bytes": 7346,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1146.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1146_s.png",
+      "sha256": "361b9ca174e2dd11441e11c85e6c0ce1b8cb2ca0470a91d4401c9b00695bfe32",
+      "bytes": 7564,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3162.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3162_s.png",
+      "sha256": "fb0b340bd1659e3df52f2859b0c4a70223df1d4f8a11a76e57ce60ec3462d0d5",
+      "bytes": 8695,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1160.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1160_s.png",
+      "sha256": "846fb19cae2d49b2ccd5942452dc3c72181110e10cb2d37a7167e94e4c9ae72e",
+      "bytes": 8536,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2021.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2021_s.png",
+      "sha256": "9cc0e9ebc921fd78c8ee96f2f2f3025f151642ae1b819e0ef2a09b6737cdda4e",
+      "bytes": 9426,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2011.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2011_s.png",
+      "sha256": "245e605c8cbede5e9c97bc92873443626cebffda9998d1d0a9fc7f3b4ce73292",
+      "bytes": 8484,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2039.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2039_s.png",
+      "sha256": "de9e8307e1c0e198b0d2104ea99cf7cb8dca96de6654eba7cb40e05313e5c9e5",
+      "bytes": 7637,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1097.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1097_s.png",
+      "sha256": "c441212d3dd8b2be77e8115b21ef786018834f1002d5b40f1cf133c36b50c301",
+      "bytes": 8826,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1145.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1145_s.png",
+      "sha256": "d70493b1d88e0820cd698a975cfbcca4a1f2f5ebb6a18c7f0522656fd2702bcd",
+      "bytes": 8301,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3001.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3001_s.png",
+      "sha256": "99f54ccab6fdc374da86e8eaae421017442f2a2ee95b459be1190b3f97fe9ea9",
+      "bytes": 8608,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1154.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1154_s.png",
+      "sha256": "e848943ee5e51a91c7c4a690bc9d89507d50987316aea4ada66e5796ff0d7ffb",
+      "bytes": 8728,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3124.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3124_s.png",
+      "sha256": "791d014c5d4a4f0bbff7c9f80eb0d26a6f10cc81d9c99ac747a78b42a2eab1e2",
+      "bytes": 8885,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4034.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4034_s.png",
+      "sha256": "88877eae6b26a5b56e01eefec8b78efa97a267e4f69f5f7c4e6e49e85d6264f8",
+      "bytes": 7955,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3071.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3071_s.png",
+      "sha256": "bd3336ece88cecc0acc46730a6b8d45f56373507aa05c56925f4d4a08bf2fbb2",
+      "bytes": 7963,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3051.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3051_s.png",
+      "sha256": "0c80943c0e89fa936f9c8e5cb51824c22c4699865bca214040d79c6775cfcbcd",
+      "bytes": 8544,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1013.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1013_s.png",
+      "sha256": "182a00111141a9cd49fa2ab60cdac717dacbc90977f48ab53a01231b62967ceb",
+      "bytes": 8159,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1002.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1002_s.png",
+      "sha256": "ee4b5de037e2544b412b8e20995edabfec07355ccfbafb2bac115a83940848c3",
+      "bytes": 8810,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3064.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3064_s.png",
+      "sha256": "14796b3fc2bc731a8fa288e69220d97c33e0e3e89f911d938c170bb2af85a7d8",
+      "bytes": 8311,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2005.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2005_s.png",
+      "sha256": "c7b1ca81dd0e80ea6b78e8e2b17826d526466981c01874ff96901cab9c5b52fd",
+      "bytes": 8246,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1081.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1081_s.png",
+      "sha256": "ba9a6e6b23143b6ea8c5f4ff4ce1cb46a4d9168f373ad7ff7145573af733ca90",
+      "bytes": 8318,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1079.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1079_s.png",
+      "sha256": "d5a6e90489443e6882b8facd631000ef706ac1376d6da422455ec0942ef3ba77",
+      "bytes": 8001,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2037.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2037_s.png",
+      "sha256": "b6a891e983785ccd6f8e49a5f2757f0b7c34a2fd345bca6c4a473b12e70cf3b6",
+      "bytes": 8815,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2010.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2010_s.png",
+      "sha256": "531cb05ef9b0012360ac397207620afc17b8d5d9c8286e862a9b8a2b3a5ad300",
+      "bytes": 8579,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4001.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4001_s.png",
+      "sha256": "3b59cf193a10a571c67baf39d979aebfc04d315cd6ae21ccbad5be2a2ddf0c6f",
+      "bytes": 7942,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1027.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1027_s.png",
+      "sha256": "bb135482b19f90643884ff01622d0db8c2e6a1ce7159c1f73effb6746bab8de6",
+      "bytes": 9133,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1009.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1009_s.png",
+      "sha256": "f0ba3857acb882d5f48dec0bfa8dd18870c061534437f0eabc1a045cb0d50dae",
+      "bytes": 7820,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1049.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1049_s.png",
+      "sha256": "71248c906419656a20d2604588ebaf22e56e159a737de24bb33a8ece1c4175c9",
+      "bytes": 8062,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1101.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1101_s.png",
+      "sha256": "03c0d79795739fda999804990c56d18db02ac18d4373229aebf1737409a192a0",
+      "bytes": 8842,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3123.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3123_s.png",
+      "sha256": "01d7de14d02249901d40ea8e5c7c62a102861f51a96da016202d7bfb74207ba1",
+      "bytes": 8131,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3025.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3025_s.png",
+      "sha256": "fbfb505c832f63e6af148d96d1fd0316666f0c344ac2f35e4390fa84af68b948",
+      "bytes": 7412,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1014.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1014_s.png",
+      "sha256": "03b0205f96baf1d3f8f649f5b2dd233aad5124e609f70209c58dcaf66810e5c8",
+      "bytes": 7817,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1028.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1028_s.png",
+      "sha256": "7d11bc58993ca2cdf5331b36249b40913a3938ab0fc580b88032f3493c4cc3b6",
+      "bytes": 8328,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3156.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3156_s.png",
+      "sha256": "2aa12adffe8f734b30dafb1f3b9153f1aa65265d6c99997c8fd30c103779caab",
+      "bytes": 7688,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2027.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2027_s.png",
+      "sha256": "0a5f59571c052e9927784bc2a8f4e1c29ca20fd17fedc5cce93bcd560477b394",
+      "bytes": 7553,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1033.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1033_s.png",
+      "sha256": "35b2d76f4a07ea4965403491e94963cb3ce511a6c6e09524204e868c8a749b9e",
+      "bytes": 9279,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1099.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1099_s.png",
+      "sha256": "48b4dba7b8640bcf1a79ac916dd385e1ef37a52d5bd44723bf95815e6714dc1d",
+      "bytes": 8016,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4035.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4035_s.png",
+      "sha256": "8d8391a9aa5f3354236066204c598643e1c1de76dfa15934070f5f0db3822613",
+      "bytes": 7983,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2089.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2089_s.png",
+      "sha256": "8ed3c6dba9b99c2a1fcd604fac83ff2c4195a7bf49fad7ebe287c6640345ca8e",
+      "bytes": 9199,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1012.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1012_s.png",
+      "sha256": "2e2065762cdb74ab091052540268a89f5f6b98736d995cc6cf55421f3c1b8627",
+      "bytes": 9884,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2054.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2054_s.png",
+      "sha256": "b025e2e7376ad370cc2c150d39a54713d6de6be68cd8f369977f9ac1a22c82fe",
+      "bytes": 9066,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1036.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1036_s.png",
+      "sha256": "0a581a83604e4c97a758428dcdf1013239887aac18bdb3d5c58d5d9b565d958e",
+      "bytes": 8633,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2090.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2090_s.png",
+      "sha256": "5e550d9271166f93afc99375a8f865c54a89bb6130c7118546850dd8a066e7c5",
+      "bytes": 8479,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2095.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2095_s.png",
+      "sha256": "f393678271efcc3b02e2f1512e0ac51c6b26b9111c9cecfff327d23c4c245ba5",
+      "bytes": 8620,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2022.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2022_s.png",
+      "sha256": "b6681ad9434d2b759c24fe8ef570d69e4e99deabb3c4ea714d5df58298d96c81",
+      "bytes": 8955,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1076.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1076_s.png",
+      "sha256": "1243bf0c501ae57573f824ff3f5666638e2660533677a38f052a1c5033341206",
+      "bytes": 9292,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1021.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1021_s.png",
+      "sha256": "390cd55f66c1c96436af8774abbc018d6f7237de14fb784c25f5b39394a5d365",
+      "bytes": 8642,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1094.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1094_s.png",
+      "sha256": "a9c6ebf1d916a706bb06fc5433083a72937729c5792cf49dc5a505ff91157af7",
+      "bytes": 8427,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4073.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4073_s.png",
+      "sha256": "2980d78309e2403abbe2fc6d77999d43c65951a0d1cb6e5625680f1005bbaf89",
+      "bytes": 8266,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1037.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1037_s.png",
+      "sha256": "3f14c264e731234139a0bb53850b440c6092b500874cd2602d02427bc539e952",
+      "bytes": 8040,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3044.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3044_s.png",
+      "sha256": "00a254cf4040eac643b2320533f1e062334db9e3a5ff86d93135cacf7e0afe44",
+      "bytes": 8229,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2106.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2106_s.png",
+      "sha256": "24335868a37cd4d49c46f53e0ff0ccb707d7030eee69108b95f69db3b0a20633",
+      "bytes": 8642,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3094.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3094_s.png",
+      "sha256": "19c437a38226381c67f32a138530c9071ae07e3bd3c8fc75aaff45462bb87655",
+      "bytes": 8763,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1111.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1111_s.png",
+      "sha256": "35f6d1183050c75ba16aad9d17e2cf2baca671911729a6b31e642513de32ac2c",
+      "bytes": 8947,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1134.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1134_s.png",
+      "sha256": "e7aadc7fd51cecdd914cfd6dbc3d60978ebedc35180997fa2cca8f8a029e23ed",
+      "bytes": 8113,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1142.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1142_s.png",
+      "sha256": "c371dde28fd780683fe800165621fcaa97fde73c52177c6d4fde96edcfb76aa2",
+      "bytes": 7827,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1105.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1105_s.png",
+      "sha256": "12d97c2a7d45e26f51f9489b14bd6c178839886542a1fbf2e03886eeb21cf250",
+      "bytes": 8992,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3054.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3054_s.png",
+      "sha256": "bc566c7e67b2e3d88fd4077d1cfdf8458ea01dc102f94da368a392b3cdfb7176",
+      "bytes": 7084,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1116.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1116_s.png",
+      "sha256": "d8b1f6cecad6b12ceb92ba3e3a017c9d99249b889b3aa653e16a31a073b3f23a",
+      "bytes": 8485,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3022.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3022_s.png",
+      "sha256": "c9454d6a11c0773aebe78257b974dcfeb0c0256633ab6b372b3421227991e889",
+      "bytes": 8727,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1108.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1108_s.png",
+      "sha256": "053d6658349da696f08fc46ef45bfae3afdf1584cb9b0c3e771a26556a89a955",
+      "bytes": 7107,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2069.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2069_s.png",
+      "sha256": "a6fd2c6309de237634f61c1c6cb9cd02cfc201d6ef9f42ca91ff0c46d3ce8815",
+      "bytes": 8051,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3157.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3157_s.png",
+      "sha256": "1640f876617d40e1f8d726dd472e09291b9c1872fee75b955f438ced3da4e214",
+      "bytes": 7602,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5050.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5050_s.png",
+      "sha256": "efa80613389d9872f3cda2efc481d69aaf37f1e69b25171333b4d349674aac7e",
+      "bytes": 8913,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4003.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4003_s.png",
+      "sha256": "1ce9422976c7bb1b0fb668d548c34f3f08dc1ecf21e4caeab85eebc2518a2945",
+      "bytes": 8527,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1170.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1170_s.png",
+      "sha256": "65f9a1b5b3ab0b6c7048372e7758aed750f59136164d64fe0245744be1ecceb3",
+      "bytes": 9051,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1158.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1158_s.png",
+      "sha256": "37e9cbe6b9eecec467f02a84bee9c35556007f76332eb6f9e948c369491efa10",
+      "bytes": 7931,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2032.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2032_s.png",
+      "sha256": "cbed7d13d43fdba789bcbaa8b28da2c46a5501f3db7a06618049a75668c1e858",
+      "bytes": 8519,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1110.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1110_s.png",
+      "sha256": "6140ee759cad5b58a7f6e3a5da125026f503a68a41bd745c0e1405428ff0ff97",
+      "bytes": 8633,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3026.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3026_s.png",
+      "sha256": "8075d84a76dd04725e85e19ce8f9833ba02e4cafd9128e0cde57892eecbb2d37",
+      "bytes": 8251,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1147.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1147_s.png",
+      "sha256": "ede188aa218e623f3990c9b3c9fd4630d30cc1fb3dbdcf11af0708304a59c9f4",
+      "bytes": 8813,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1087.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1087_s.png",
+      "sha256": "f86e4fea00d0761b218b05b6d27e270951c388212a11eff4f3d39f2e5fb4900b",
+      "bytes": 7855,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2035.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2035_s.png",
+      "sha256": "3552b0d105b115d0b1a037280c6087b8e5ceae41504e33bbed06a9cc6ba4fe30",
+      "bytes": 7763,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3103.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3103_s.png",
+      "sha256": "54197b1f52afa3c0cf322c5aceba1cccd5cbed85cbf226d026d59bfcd40202b0",
+      "bytes": 28873,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3074.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3074_s.png",
+      "sha256": "0ca3be0f0e06afbcf89f93eedbc853949706e1e9495867ae0a976dbc7901bc29",
+      "bytes": 8412,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3101.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3101_s.png",
+      "sha256": "ec2975d63fbd82003f50f57e93ea4e2c0dd8a82ba535c1486ae025f8c61e91c7",
+      "bytes": 8739,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2086.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2086_s.png",
+      "sha256": "56c61a0a970b74d7af17b2045ddd8fd2e7065827a402e00eec4ee050f5e7c224",
+      "bytes": 8632,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5070.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5070_s.png",
+      "sha256": "3b01c871673cb68437adbce716bdaa97a9c8a10e7c4d20eae07f44a9e5eb1319",
+      "bytes": 8413,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2018.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2018_s.png",
+      "sha256": "a7d28bef6ed85937b0d38fe96de848ba474a6981e36a4f4784d013c7998b660e",
+      "bytes": 8232,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3024.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3024_s.png",
+      "sha256": "908ef85659bb5d953e2ad1b16612135a5ba235d4ffa32b63919a0f6411b7666e",
+      "bytes": 7518,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3135.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3135_s.png",
+      "sha256": "b8e6c8be154bdff9539999477e9c8402660e4c3c91dae86dc358ed081741d9db",
+      "bytes": 7746,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1039.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1039_s.png",
+      "sha256": "b30ed14ceda63bd0882c865bc347edc95dd56529213eb727f6e08a74a677875d",
+      "bytes": 8262,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3091.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3091_s.png",
+      "sha256": "1761265118703081c0c213e0c26b0f32baf2ea768ae0ffc8d6b90e817b5eefb8",
+      "bytes": 7826,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3041.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3041_s.png",
+      "sha256": "0f3a7327caa819f01f913454390d455fd74aba79e45dec80fa7b4dc9e4d6cd75",
+      "bytes": 7551,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3122.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3122_s.png",
+      "sha256": "43cf49a4a8434cbc9d1534ac2a79644e96ac7299ddc0408c4ae7b20d9200c21c",
+      "bytes": 8742,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3023.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3023_s.png",
+      "sha256": "6b7fe3a0bdd18ec676d172bab3c0fe9776f92a095b26ac9d4c83ffdaa0de6bb5",
+      "bytes": 8551,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2126.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2126_s.png",
+      "sha256": "44e1e1b1d9b56d8d865edf34b5b41662522a2ead7db0584f41b5e420239782e2",
+      "bytes": 8560,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5016.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5016_s.png",
+      "sha256": "e3f836086a613aee3a7a6ccc2e89c6960d7f21216647f9db587d0784c7b652fd",
+      "bytes": 9203,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4141.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4141_s.png",
+      "sha256": "ba724f211d7405b37fda4d65f7144c1791fc893a2e1159f36f6660d7f97c66f0",
+      "bytes": 8580,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3055.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3055_s.png",
+      "sha256": "ae15e4183201e3e52fa6e13b3ecccfe470d1357cfd7e2f4a0b2901a58b89425c",
+      "bytes": 6327,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1128.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1128_s.png",
+      "sha256": "4cefd2732e992b1db60a4fdc6b3d16e8ac880635a2658604eb211e876f43def4",
+      "bytes": 8023,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3102.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3102_s.png",
+      "sha256": "ac6881303e93971dddf4c34bac58711b8b629c5d7ff4c6e9904b0033f178b867",
+      "bytes": 8382,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1113.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1113_s.png",
+      "sha256": "1eaf09c9d95c586d906027693dd148e15640998164bb1fb5ac3c870eaf62dd0c",
+      "bytes": 8630,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1161.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1161_s.png",
+      "sha256": "24c6dd3f8928d0cdf6c144fae2c81ed410a5331ae1ddd58adcb8b274a2d97fb2",
+      "bytes": 7838,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2085.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2085_s.png",
+      "sha256": "db41feee3a0ce2c15fa4cf468539e944d4d90a053b2f053847a5684f65ef86cf",
+      "bytes": 8281,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1024.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1024_s.png",
+      "sha256": "001127e841abc88f7d256b8e377b843f6c1f708458592900896c873e71c4f7d2",
+      "bytes": 8606,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1130.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1130_s.png",
+      "sha256": "e99168d9c61264ff604bb0d335486745a0b8b81f7ea09c4983890df0af339d65",
+      "bytes": 7890,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3131.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3131_s.png",
+      "sha256": "9f740acebc337346bf3467bef3f6bfad59de2a67cd806bdd02b132cc2853df4b",
+      "bytes": 8808,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3053.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3053_s.png",
+      "sha256": "af6f9b9342d9190bb036a5eb28aeea1fe3b9a36486a47692a5d0609347b5c15f",
+      "bytes": 8811,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3052.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3052_s.png",
+      "sha256": "72ce77d8b1d0aa0597a523953acf83d5d61e7db1a14db115f350a44a0b487675",
+      "bytes": 6841,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1055.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1055_s.png",
+      "sha256": "5159ca8b87acff198ec7eb235c34330488fdfc7960c74559bd0e975215626832",
+      "bytes": 24780,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2006.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2006_s.png",
+      "sha256": "9ed3c47f31b4a0e962f8286c2ed2116340e192e84ee80c2a5708f4c39333fe32",
+      "bytes": 8597,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3011.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3011_s.png",
+      "sha256": "127985cc52771e7a3775f5768ef1600f7cff09a8a654e4320b68879177289cbf",
+      "bytes": 8147,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3151.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3151_s.png",
+      "sha256": "2c3dfd15975af63f32b8f2cc36b09a6eae6507e2aedce01957f38308e2d5ad4d",
+      "bytes": 8876,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1152.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1152_s.png",
+      "sha256": "5fb2434d216199a86bd554511cef618d933c583b91586752eb0c1d6f6080ab93",
+      "bytes": 9666,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1011.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1011_s.png",
+      "sha256": "3c450ba631d015b24efac6678232d4c6bee8d605278c2f410a6d56c293b418ab",
+      "bytes": 8359,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1023.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1023_s.png",
+      "sha256": "93c318d09fce3dd38b55a01ec08deee704c0b1ca1d289a48e29f4cb985d5faf7",
+      "bytes": 7922,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1047.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1047_s.png",
+      "sha256": "126d70d74164d4d6328db7c8da88a877d9377ca01d4cc87aa3bf5706d7698b1c",
+      "bytes": 9177,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1086.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1086_s.png",
+      "sha256": "5f858dbcb508a31e0e736e30066b3312e596a00b8f900ccddbd764aef88875a7",
+      "bytes": 8011,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1085.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1085_s.png",
+      "sha256": "01427e96fd3547ff077dc7a6078ddf60e19a3798186fb7625cfc63dcce80a1ac",
+      "bytes": 7464,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3084.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3084_s.png",
+      "sha256": "f89d65de18e19a110ebbc0e7817d31df7a560c0df33aeba655f7a827a2f8ba33",
+      "bytes": 8875,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3063.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3063_s.png",
+      "sha256": "26304945c43c2183ceeae7dfbdcfa225ee9b9b4096abddc72cffcc98ccfab27e",
+      "bytes": 8513,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1006.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1006_s.png",
+      "sha256": "94a48c0aeee3d4508320d4a756bfef278f8ff42310b39b9a1708f3b85076b223",
+      "bytes": 8915,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2028.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2028_s.png",
+      "sha256": "b9bdb73724abd8c604f1bafb564a59e70fe4ba09b33582db6a8ccd5118fcf2c8",
+      "bytes": 8344,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1107.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1107_s.png",
+      "sha256": "0bd3fc100ed4bc4ce872d02ed1ca1c9bc20bf6ae674e6df257054be9bba74514",
+      "bytes": 8549,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3003.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3003_s.png",
+      "sha256": "77cd4752243b5af1c6e5e34a8e2e0fda30cacbb8e047046a1bda8b49f6f32aa2",
+      "bytes": 8340,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1070.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1070_s.png",
+      "sha256": "25aaf1b9712b86a7a1df556a1091487fd960cf2f8b7f13cd78aa3297d95abbc8",
+      "bytes": 8509,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1159.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1159_s.png",
+      "sha256": "0d02d57ba034a168b99eab9502dda1a34b6aea08c436dcc6b11de3ff53c18133",
+      "bytes": 9174,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1109.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1109_s.png",
+      "sha256": "7d35776dd487512c53adbd0e194a713e69d66ab8a1db16c7370e58de05630132",
+      "bytes": 7739,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6011.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6011_s.png",
+      "sha256": "dd0aa0780bf6df67f01a150894f93881b6186f548558255def6afa2b0dbffcb9",
+      "bytes": 8687,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2070.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2070_s.png",
+      "sha256": "08256aa724d45356b5ccb9340b0926829a931bb6d1595edaefdc267830b77850",
+      "bytes": 8244,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3163.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3163_s.png",
+      "sha256": "ff8419d4d81c1138459166a9fbda3818e8a2f7eae02db2db507cee1c58d05a2e",
+      "bytes": 8063,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3092.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3092_s.png",
+      "sha256": "ea6060a46697cd9830ec9f604b4b3a5e106e86920cfd7da5cda504b95b9fd071",
+      "bytes": 8451,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1029.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1029_s.png",
+      "sha256": "27f9dd9e7ed0a43d1e4e3755ec228a4d654593cd39b0cfaf4ba39baf92620abf",
+      "bytes": 8446,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5149.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5149_s.png",
+      "sha256": "c2d950a59f9191c372db91158154384821f49e182ce66537f933da2a61426b2c",
+      "bytes": 8731,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1095.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1095_s.png",
+      "sha256": "42e383f55f8d6dfe1aaa5cf28ba9df24f057fb3c4abcdecd92105f0fe48607f4",
+      "bytes": 8755,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3153.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3153_s.png",
+      "sha256": "7f5aa37ebbf577019b9eac2d257253c134fb5be7ce085d5079b7eec478c1e1da",
+      "bytes": 8484,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3035.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3035_s.png",
+      "sha256": "a34bb857ca0a0ac53c04f0bb0ba3bcd93dea71ae466c96ba559d0c8ceee22bf3",
+      "bytes": 7754,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1031.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1031_s.png",
+      "sha256": "0f4efdf254ff2b52fd582a4fc8e8bfe2198eb9fffcdcbe5b272b886d6be9e57a",
+      "bytes": 8057,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1126.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1126_s.png",
+      "sha256": "c864ec28f67cf86c15cc8c16becdf9508214b8dc4ef06b94d653054016dcafa7",
+      "bytes": 8721,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3113.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3113_s.png",
+      "sha256": "541ebe7fd046c4379ec9b93e92bd16796f90309deea05d05f935338aabff6eba",
+      "bytes": 8687,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1069.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1069_s.png",
+      "sha256": "f1bb4564d927b4a164d446f253a7177f5e62872615d3b17880e3bc6635fdf285",
+      "bytes": 7458,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1082.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1082_s.png",
+      "sha256": "de62e72d86eb80ba65d8ecc85b844a690d772c9d752e3ba8bacb49f454e1049e",
+      "bytes": 8193,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1066.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1066_s.png",
+      "sha256": "55fa1a777b00a613fdf100304c8c6e681849ca12a3fa460ba93654a01dc0c6dc",
+      "bytes": 8651,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4044.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4044_s.png",
+      "sha256": "7da088cc1863bcf4cb60a93b9830b1ce4614a664da93bac8514f9c72a061a39a",
+      "bytes": 7870,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2047.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2047_s.png",
+      "sha256": "b35dad48b898d4921dd7fda16d04cffd24d83dda52da114d78beb75bcb88c278",
+      "bytes": 8924,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4041.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4041_s.png",
+      "sha256": "a3b56bdb32a13ea7eb448193034e56c6ea804be0cd04982e86ec1044b65f135b",
+      "bytes": 35602,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1032.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1032_s.png",
+      "sha256": "ffe008695800a3fe669467946cee6e09df11a5566384874458ff3717cf73aca6",
+      "bytes": 8560,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2073.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2073_s.png",
+      "sha256": "1ba4a3cfa78500ae08e50d01aa4f66c0bcde6ab7156ec98b0eb2e93c4ea36e00",
+      "bytes": 7999,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3121.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3121_s.png",
+      "sha256": "bbed6f3b0a5234b6ebc7ac0d648b6e4cd2003943ef3736735d5ef8e27fa0abe9",
+      "bytes": 8518,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1096.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1096_s.png",
+      "sha256": "bb9e6e074165964289f05b39e70deb2f07d583e3436b52a7e61508b8de628c8b",
+      "bytes": 8528,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c0002.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c0002_s.png",
+      "sha256": "f45e5ff9efa2ad20081d208b31d2b4ecceba20393d70adb7dc3f6e268dbfc580",
+      "bytes": 8597,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4023.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4023_s.png",
+      "sha256": "d4935953785be6618186578775b45bd8362eb6e7be99d52cdc602fb74fc8dd48",
+      "bytes": 9117,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5089.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5089_s.png",
+      "sha256": "9850dcd761ca7f71cc529b935349af59daad1ed189c03bda4580433a471e4e6b",
+      "bytes": 8146,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/m0063.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/m0063_s.png",
+      "sha256": "77f6d0161fcbe285d6254c5bf41ab6b766bc4926b38c96db47eaae965a66f1a1",
+      "bytes": 5769,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1122.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1122_s.png",
+      "sha256": "1670d237efd45c1d57fc877d72c7c605e56b79832d27145c33680038c26817ec",
+      "bytes": 8069,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3014.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3014_s.png",
+      "sha256": "16c3fc89cdb6dd3babcaa9393f13a456b61679d15186a0a3509a163e9f15cb8e",
+      "bytes": 8539,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3072.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3072_s.png",
+      "sha256": "76e137ad86f08c38e8636cf8acb12ce6374f65e4e1ae4d59df5c2598d2878781",
+      "bytes": 8420,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3042.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3042_s.png",
+      "sha256": "99cd39904bee1572d81cb9062fdfa2ee1bd3c4ef538ec1c7b620493f0e93a03b",
+      "bytes": 7915,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3033.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3033_s.png",
+      "sha256": "b4427cdaca2387b882cd624dfa68cecb432ead14c8aa673948fb36d96677c4ca",
+      "bytes": 7099,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1044.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1044_s.png",
+      "sha256": "7858ab78b958a3777110b6ff0f02b90675821a1e05fa5162a6f1246c9713fcb3",
+      "bytes": 7997,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4062.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4062_s.png",
+      "sha256": "152b0f7b18dcea5ba198d41ae6a6a60e6da53bbdeb973ed166c7efd1e5e46f87",
+      "bytes": 7956,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3132.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3132_s.png",
+      "sha256": "7212638baae85631b219d1a843914147d2a2e92900b864e5fef4b8676cc268dc",
+      "bytes": 7925,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1151.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1151_s.png",
+      "sha256": "74fe335f56d1170a5f56bc34d8811d8755ae39213f158c9bbf3cfd3bb481266e",
+      "bytes": 8453,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2109.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2109_s.png",
+      "sha256": "95e08f1ddeaa3d8cc1ba7a8093ebcda2626266692d346cb9ee250403724f4724",
+      "bytes": 8030,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3061.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3061_s.png",
+      "sha256": "b34c7656f3b5919c730e52725d199ee24cd57e6acf9dfb135559a849f67ea766",
+      "bytes": 8365,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2165.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2165_s.png",
+      "sha256": "dfdb0d7cd4068a307828c1d22817aaeb98d83e90da8bd880604d11a767838b66",
+      "bytes": 8312,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5082.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5082_s.png",
+      "sha256": "d78cb8db340a184b72522240af8e086ee6010c85ca113d7cd67e1476db48cc84",
+      "bytes": 8375,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2072.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2072_s.png",
+      "sha256": "a2d0b4a89a5b2f9c00c64721861bf0a8ea68e1f55747c1239eb86c6b2130a034",
+      "bytes": 8020,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3133.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3133_s.png",
+      "sha256": "eee2288817d6f033c287bc5f62dfe404a67382e2e87639a596032088c6a83e9e",
+      "bytes": 8468,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3045.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3045_s.png",
+      "sha256": "5a14857d4d78b9c32f49c13d6794bababbc3a59a9aaa45f89aa55fcfa9c92886",
+      "bytes": 8494,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1080.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1080_s.png",
+      "sha256": "b3651596a9feb56d893cbade961b65568bd46faad419e989182bdf205189b627",
+      "bytes": 8428,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2087.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2087_s.png",
+      "sha256": "2a0259e308ccd64e56d9b4badad08d71ac2dc617e0cd2c9819e0b26650b63e24",
+      "bytes": 7315,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3073.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3073_s.png",
+      "sha256": "a90ec359a5d18718e15b68d0070bf275590815472157496d4722f5a3657060c9",
+      "bytes": 7899,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1125.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1125_s.png",
+      "sha256": "c9d28ddd32100d05f4bbf352131fa7549868a88d836613c2223d68f6100a29bd",
+      "bytes": 8754,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3125.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3125_s.png",
+      "sha256": "89266de2d4aef9cc7467c2f3b5b5846c258fddd6e1cee9f6b745dd1e4a115e2c",
+      "bytes": 8390,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3165.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3165_s.png",
+      "sha256": "5fca6056cf069913f1053215fd9da606998182c46cf1ffbd89b021c5e72edc54",
+      "bytes": 7817,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1035.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1035_s.png",
+      "sha256": "1c18405c2987b66e1a1b4aa1987abe90aef7483fc4d753dcdb76e49705bb0bfd",
+      "bytes": 8404,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3005.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3005_s.png",
+      "sha256": "84678ea665b610314bb0cab333dae0aea4faffb2fb4fab2730f88355c7a4e373",
+      "bytes": 8081,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3164.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3164_s.png",
+      "sha256": "00b25ff508a3fc86d5ce7475d927d7079bf78df4af94418cafc6b783ae2e6194",
+      "bytes": 7613,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1115.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1115_s.png",
+      "sha256": "1e9627d14f8672cc54f2ac1d0529c0e4c5d0708ba7d4609a0aa9c45bd4e15005",
+      "bytes": 8196,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1118.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1118_s.png",
+      "sha256": "3df27653588467008002793b81af49d636c1c7dffb9cd012552058aa7623d597",
+      "bytes": 8415,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1001.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1001_s.png",
+      "sha256": "4b99b03b4201079f3e461071b94ba576da1a057fc0ee9371a5597f24f8c48859",
+      "bytes": 8091,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1019.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1019_s.png",
+      "sha256": "292bf8ed6ae658fcb708638bbd64419a424a4506f3cf85ba64d2d48d188d4674",
+      "bytes": 8668,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1090.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1090_s.png",
+      "sha256": "14043d2101107055b1dbba1d3f2c6999fc64e4ebbb2bbd0371d646e602a69318",
+      "bytes": 7794,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1114.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1114_s.png",
+      "sha256": "2bec869f0e6896527bc37bc2ce85505bb546c540991eb5580567276046f9b083",
+      "bytes": 7601,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2074.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2074_s.png",
+      "sha256": "9f1f0a2d2b8626beddc007dd60c5b0df1aef4ae8862945f3bb594314884885d0",
+      "bytes": 8582,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3075.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3075_s.png",
+      "sha256": "44e3ee99026811dca37a07d7db634aef7298113bfa287f766ba1921e8f6da8c6",
+      "bytes": 8482,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4051.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4051_s.png",
+      "sha256": "5b87d439848d0d93d9b767623e5fb4ba3390e5fa58731dfe4cfac552608d830c",
+      "bytes": 9143,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3160.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3160_s.png",
+      "sha256": "c62ac00e7401cb61aa1d20d02a50925e57cadfca73a2f0de80c14723a63ed5ef",
+      "bytes": 8400,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4013.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4013_s.png",
+      "sha256": "619cb557b8c70c12dc3ece04d96515008a86af614ac4790f6f8a121b1a74d46e",
+      "bytes": 7517,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3034.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3034_s.png",
+      "sha256": "67c972322cc20e7ebdfc2137e95d7003e470dbbdf5a85c95934fec82c3cae3aa",
+      "bytes": 7346,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3062.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3062_s.png",
+      "sha256": "f13bd239b043e9a438848fc2ed2fcac82ffae6824bfc9d0025d48f0e1dc9cf3b",
+      "bytes": 8141,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1121.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1121_s.png",
+      "sha256": "4f99aea9c25ef9f849d259f38aaede855e913524c67346b6faab4333530440ec",
+      "bytes": 8097,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1054.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1054_s.png",
+      "sha256": "ce47b04723cdb11d33a08a772cc37b87b545658ba0639b0391e078c11d650aca",
+      "bytes": 8098,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1136.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1136_s.png",
+      "sha256": "5b95116c5f4c0f69ace0f349e5ca8789cf25b97a1950359beff794a3067194b4",
+      "bytes": 6654,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2029.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2029_s.png",
+      "sha256": "30c6e02c5f0b73e3d9b240d3ac28a27193dacfddac849aee69ff3433e5176042",
+      "bytes": 8986,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1102.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1102_s.png",
+      "sha256": "d2e78cd5a556a23221d21071ca209063c55bd31b90f052d88a14dcb2882b13da",
+      "bytes": 8631,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1169.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1169_s.png",
+      "sha256": "020cc6cf10742a12a5814f05c1bf65b15e15910c108b945d72bc8cc3e6ddc9a9",
+      "bytes": 7794,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1043.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1043_s.png",
+      "sha256": "3f7681965bfa14bed16d3b1d87a401d3ccc9d17b1b62fce7b51d029119cbe3f2",
+      "bytes": 6809,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3013.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3013_s.png",
+      "sha256": "f358bdec4cc04339bd2bb40e8636c2fa667c10806a4875a0925ca7ae061fbe03",
+      "bytes": 7030,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1003.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1003_s.png",
+      "sha256": "9bdca7a90c6b3b1b3f25af58fadae930171f43c3ef24943a8f5a95b044fbdc8d",
+      "bytes": 9274,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1135.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1135_s.png",
+      "sha256": "4c7799bc7c9958c2af398cd3ce3742497e07548008da39bb8e2433634e616941",
+      "bytes": 5939,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1180.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1180_s.png",
+      "sha256": "25d2f57dd8ff29a6c3af6c21da20d66e0ee4b1abeb6fa7fef69675da637af77d",
+      "bytes": 9240,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4144.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4144_s.png",
+      "sha256": "f0bcb77a91517f5fc153485e1132d1cdbb63c9fc83d7c109cc53e24845209765",
+      "bytes": 8665,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6065.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6065_s.png",
+      "sha256": "6dadd0c2cd5edd3e06728c7a6861e151e678d151c6893b2f44e262a5be7f397a",
+      "bytes": 8277,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5071.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5071_s.png",
+      "sha256": "20732dda049a1bebe1f49dbd6912aae4449d2be1e5766c77ce0e534b5ece823d",
+      "bytes": 8540,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1106.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1106_s.png",
+      "sha256": "70317a0f9be51841d6766a01e3198efc4e39437849024f59f9f5808e6efdb91c",
+      "bytes": 8623,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4142.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4142_s.png",
+      "sha256": "931cfe289ccef34ec9d4ded926643ea8ec82b2993b37ac6cd15a164c9a49edfc",
+      "bytes": 8014,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1040.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1040_s.png",
+      "sha256": "ecaa313870e2fd7ab4676ae96a85595f2ac6f1088d1ced97a87882fdfdfe3a19",
+      "bytes": 8022,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1038.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1038_s.png",
+      "sha256": "b3ed35a0e51669ee28a7820d9f221f5c2962d4a6774797079a8bad00990469f2",
+      "bytes": 8466,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4005.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4005_s.png",
+      "sha256": "bd56bdc08585bc084ea43ed5d37d36cd51627fb264dde438906b95c691831503",
+      "bytes": 8365,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2003.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2003_s.png",
+      "sha256": "5b651747bead0a05a00405bda18526d1d484d7fb715e95e936c8bed4874d57a5",
+      "bytes": 9184,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1157.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1157_s.png",
+      "sha256": "d3b773542400e44c3e88873ee8e26c43cf6b594d8a7f5efe373cf8eaa610b479",
+      "bytes": 8447,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1132.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1132_s.png",
+      "sha256": "a4f9e377944224aa400e8f3c39ab8ff3edaad185a041c78de67fcca3fcee8021",
+      "bytes": 8717,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4052.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4052_s.png",
+      "sha256": "d5122f7b466b7e66f4d9c662a33b40ef63577b646f8d62b650011218f39311f4",
+      "bytes": 7463,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2017.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2017_s.png",
+      "sha256": "8847601b623338d098fdb2b6108d670105d3ed55673eca1b8294032bd54d52c5",
+      "bytes": 8049,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1123.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1123_s.png",
+      "sha256": "9b408a7adea512f31387484380889a04dd91ba5eb873b36f53fc9b18dc31f70c",
+      "bytes": 8189,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1072.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1072_s.png",
+      "sha256": "ed11e8cb27a6cebd72c0f54df0760a394ead7742116dbd6ca22321dda16be7f1",
+      "bytes": 8931,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1004.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1004_s.png",
+      "sha256": "bca3627fa3d877a17a9e89436da26bcb4e4ab1378b390ef0213b8b10db07ce7c",
+      "bytes": 8349,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2062.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2062_s.png",
+      "sha256": "8043cf3ab85a8349657c9da7d03e2134f2e3069a29e35fcdc3ad65932123ff3a",
+      "bytes": 9048,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1092.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1092_s.png",
+      "sha256": "42710cf3dffb397e1eb6d4a147a1e43d2e53b98fd593556de1bb3af0068b0d5f",
+      "bytes": 8651,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2111.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2111_s.png",
+      "sha256": "84cf47c8ca45cd574363aab858daf9b82178002ee1c5f891dcc7b333d56fff6c",
+      "bytes": 7881,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3104.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3104_s.png",
+      "sha256": "1aca3216ac8b6e4ad10792744fa85504b8dc0c31defe3cddefefd05d44e99df9",
+      "bytes": 7782,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2038.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2038_s.png",
+      "sha256": "36f91dcdb4cedf2039c2b111643b0901c8a00bef319924633f1b9a5d26edac67",
+      "bytes": 9307,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2050.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2050_s.png",
+      "sha256": "88ce2c456105ef9b5304a9bb976ecc8ca8975518d0f082a96906a43dd4763804",
+      "bytes": 9115,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1174.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1174_s.png",
+      "sha256": "190157e26e5d84119d70d102f644ae055f010d4242a0c8ed0df04671155b7c72",
+      "bytes": 8512,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4012.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4012_s.png",
+      "sha256": "cd49ae33a3ea47255084ade880fd68457dd0315a94bce2bf6fe1ff4bd0b1bb33",
+      "bytes": 7795,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c5024.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c5024_s.png",
+      "sha256": "e3844fccfdc2c2bbe9dabd53c1f9a5fc5931098cb7ee7b1193ab4ca7b626bac6",
+      "bytes": 37424,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1065.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1065_s.png",
+      "sha256": "2b1df695ab992c8ca862e4f748c23650462190825469369b33560b9bc21b77ba",
+      "bytes": 8564,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3155.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3155_s.png",
+      "sha256": "9f77f0c5fcae05ba9f7cd2811bd88226f57ab99b8994e4aa6554a089987a8adc",
+      "bytes": 8542,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3015.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3015_s.png",
+      "sha256": "73bb24bd77157652fd46b724d14405707f3324010a7cea555ae84188b8d2461b",
+      "bytes": 8885,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2088.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2088_s.png",
+      "sha256": "e7f775080cfd4a6314a17022e3b9c71da6b25af2a18c85c214dfac92697a447f",
+      "bytes": 8777,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1127.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1127_s.png",
+      "sha256": "2ee6d00fac94364eaca8d1ad33b62df1b03be685479aa0073b254baaad54e1c3",
+      "bytes": 7647,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3152.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3152_s.png",
+      "sha256": "8b5565f9df9874a7861685805e35d966c701337a678ba2641f0c8144770e1b23",
+      "bytes": 7445,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3154.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3154_s.png",
+      "sha256": "2b4cf86652b3e0d302c663f5eea62aeb2421c1e83fdbd1aa07b6e0d5d8467823",
+      "bytes": 8443,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1067.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1067_s.png",
+      "sha256": "8399693daec8b2284c190b97aca2c1b44938f03d46fe0d68b4b65f96d34101ff",
+      "bytes": 7920,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3032.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3032_s.png",
+      "sha256": "f5ef2264876b078040414906610d4b02c0e2f1d6ce3c8f6b2028657c73111757",
+      "bytes": 7932,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3002.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3002_s.png",
+      "sha256": "fc0573295bebfb61295b564a21cff00da9bf783e42cc60fc060d9c8af5cb4b7e",
+      "bytes": 8215,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2065.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2065_s.png",
+      "sha256": "8accbf3aac692db27381286abad7e7bf732310d4375f29b7f9a5f1cad27bfc5c",
+      "bytes": 8159,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1050.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1050_s.png",
+      "sha256": "71ccd250ed7f3de33c99ebb9f400becf5a4ab3b37513ff8c6e7e2320b437c7a0",
+      "bytes": 8472,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3021.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3021_s.png",
+      "sha256": "bb1f47ccd6020be5255db30b82a672df4a1103c71023cb8033a98f11c84a81af",
+      "bytes": 8748,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2036.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2036_s.png",
+      "sha256": "2d6aa58f37f1dee3ed2a40d6eca35402adaf78cff92f29261e9a5ffd8338db26",
+      "bytes": 8914,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2023.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2023_s.png",
+      "sha256": "c570d0073a23bbb8188a1b1f1b947d9ac33a56fb83777f0c6a1b5bd9d277577b",
+      "bytes": 7142,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1042.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1042_s.png",
+      "sha256": "6c471f6b84c364b3e236dbb69f6ec1eac334e722045ae8021d869634823bfb6f",
+      "bytes": 8152,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4143.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4143_s.png",
+      "sha256": "7d9d6d277469bedfb3c5e1a30275f5b1e6de157e3c2315141904e49c81c80060",
+      "bytes": 8617,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1166.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1166_s.png",
+      "sha256": "2cf08620f31d0604d6f47600ab687a3dc7c441538b4767fbc3b7f9c6194f4c69",
+      "bytes": 27881,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4103.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4103_s.png",
+      "sha256": "4af2364674a3e31641d934b948fe7aebad3e0c3e9a1cce994b6c116d058b98b7",
+      "bytes": 7088,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1074.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1074_s.png",
+      "sha256": "d1ad6614471d56521f44d9a04d73920105308bfa851391a7db2a5443d62cabad",
+      "bytes": 8177,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1088.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1088_s.png",
+      "sha256": "014e285bd7ca4f51f37dab61b93a29037dc50a414edfbb39165089c8a98fcbe6",
+      "bytes": 8406,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3065.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3065_s.png",
+      "sha256": "3286f275afe19bfb794de99f4b4bed048300feb77a5ebb0eaa2ac2b4659592f9",
+      "bytes": 8899,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6014.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6014_s.png",
+      "sha256": "6bd253564b5b3fbf0a791c5dcb9aa4aeec1365615ce947272721cd3979f84eaa",
+      "bytes": 8001,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c2020.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c2020_s.png",
+      "sha256": "d71015f75c5b984c0d96aa826c2d00eca0ecbf707f56483c1587e11deea6b039",
+      "bytes": 8250,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6020.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6020_s.png",
+      "sha256": "db64b4f342aad43a82dac296ab5432b4782647813c1d17f444dfb3ec62e1b064",
+      "bytes": 7973,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/m0171.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/m0171_s.png",
+      "sha256": "4bb55c9d290256df88dcadc85808f16a992ba8840186a63a8e9d66c02f9d1525",
+      "bytes": 6487,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c6003.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c6003_s.png",
+      "sha256": "40a516b5e45b25a26fb1f4a5326ce46a3c4ac99ce06fae9a6b84a08f436c3dbe",
+      "bytes": 9453,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c3134.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c3134_s.png",
+      "sha256": "957a69263683ab7ad14af08e5fa262284abaa910eca4958cf2bb5cbe51577b97",
+      "bytes": 8554,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1016.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1016_s.png",
+      "sha256": "7711ec996c5466badf4856381b724eeee7d8a4fe36819b21843e575cbf52606c",
+      "bytes": 8995,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1030.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1030_s.png",
+      "sha256": "7e434c2b2ed65cce0ab8d2804e23f18958d7e7cc22fb3ad1b33d4e15dd2aac74",
+      "bytes": 8448,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1119.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1119_s.png",
+      "sha256": "b7cda77c1226fd02ec782d2559d4e4054a728aaac29c4a684224fd6a4cf9a6f8",
+      "bytes": 7695,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c4071.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c4071_s.png",
+      "sha256": "3b509eb3d0407a81908662117b51ed83646a3f80af37bff185a6488b365254c3",
+      "bytes": 8296,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1083.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1083_s.png",
+      "sha256": "506bb863b6d8167bc1e01822ebd502dd2bea6941378623cfa684f62150e70b74",
+      "bytes": 8922,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1010.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1010_s.png",
+      "sha256": "38de0529d705a88f7bb0d2edad71d7e72a43ada7bd0517c8b2c30e6acd61d923",
+      "bytes": 8463,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1138.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1138_s.png",
+      "sha256": "6b44cb147ad44a2f83f7367589897f82307f86624aa68d9a7853928d6b6c8683",
+      "bytes": 7776,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1137.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1137_s.png",
+      "sha256": "c81d8de75b19f5ca9ac93507d2ad7fb1e59eaaca748930157a58e8f76ff7d9ce",
+      "bytes": 8104,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1140.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1140_s.png",
+      "sha256": "859eaba6dc8cd2d3587e2162fd4d83fc8b5c7247f37245a149e3c5e3b8d4f7be",
+      "bytes": 7895,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/heroes/c1139.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/images/hero/c1139_s.png",
+      "sha256": "bd8268aae27e697e988b0473e855c33e3f82dc2e5c2432e1198189689f8a720b",
+      "bytes": 8835,
+      "dimensions": [
+        112,
+        112
+      ]
+    },
+    "/assets/sets/sethealth.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_max_hp.png",
+      "sha256": "cbef3ccfa2522e33aa4b406bbbf0944cb6bd9a98e8749ebdf7c1f0420fdc6644",
+      "bytes": 17803,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/sethealth.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/sethealth.png",
+      "sha256": "bd66bf8398a88496c1da49f2fb19ba8aa1eaed1d5f934424cfa7667966b8d460",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setdefense.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_def.png",
+      "sha256": "e139e30545b48c915c8b506c087df0b3fec961821689fe76e9e0664185253beb",
+      "bytes": 18801,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setdefense.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setdefense.png",
+      "sha256": "dc7934f0ddc46fdbc5f64d02621c7e1040b07bbce95e8246cc93d001e2fb9451",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setattack.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_att.png",
+      "sha256": "bd2d2445172f95b0388633eaaaae4eb9e89e8799f6edbc22a4ecca4733ae1177",
+      "bytes": 17637,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setattack.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setattack.png",
+      "sha256": "f1f4804c490338e31a69649ffc00d23aa40e47984e1460bb60dd275eb06d5154",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setspeed.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_speed.png",
+      "sha256": "4bd88169be868c47aadb11121a0c9bc728186f00190de5df3ea489a86896ece4",
+      "bytes": 17654,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setspeed.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setspeed.png",
+      "sha256": "b8f6d40e73a9005b923be5132f243780db0fecdaa29a83e6c9dc11a103286677",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setcritical.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_cri.png",
+      "sha256": "c0ef6670250bac559762380a52f44d4bd50ef6a4e142c6c830cfc4b286fabe6a",
+      "bytes": 19748,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setcritical.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setcritical.png",
+      "sha256": "003e3e8b64a9fda8e1d8b0a5e4a49a8bdeadcc83dc6c4e80f465cb896a28bfec",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/sethit.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_acc.png",
+      "sha256": "5c1802271463f84fe3b7540ef64930817ee2970b91cf15511ab31424f2612532",
+      "bytes": 20143,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/sethit.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/sethit.png",
+      "sha256": "62e4e0db143b537eb76f89784469ca1794e3af662080c501a28a629f15ca033d",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setdestruction.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_cri_dmg.png",
+      "sha256": "fc356888a6ca7d9abd3764e7c9d8495f382b6a971efe74783b17283c355b53a3",
+      "bytes": 18935,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setdestruction.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setdestruction.png",
+      "sha256": "10cd7589d158ac8c5a0eb0a9d1b9669773b7bf2835799c3614b3636782575626",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setlifesteal.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_vampire.png",
+      "sha256": "4eaa812b20622ac9821171d07871bb9b4eceb173b9a028da5a14d2b2dfc18f2c",
+      "bytes": 18700,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setlifesteal.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setlifesteal.png",
+      "sha256": "2f92a11314d2abbb687fa675b5787a7eb7ebba40c81aacd761c83daaf51acb4b",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setcounter.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_counter.png",
+      "sha256": "a5d5f2ac9dcc922868f2cc045a8f96957f0f07722758e7d96a61235484e01b2e",
+      "bytes": 18860,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setcounter.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setcounter.png",
+      "sha256": "a5db4519415d8c4d74fa0aa06f3ffb477e7fa82e2589658a0b97c6c98fe5d480",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setresist.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_res.png",
+      "sha256": "995998ad10db4c635600ac817ea6f6449b63e458f0bed9628ba9c7465bc8c240",
+      "bytes": 19799,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setresist.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setresist.png",
+      "sha256": "af10443b018972f014ebb5fcbf3dea241d09643e5cbaf94650d9e38a7087baa6",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setunity.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_coop.png",
+      "sha256": "52c6ebb39116e11a669f06bf9e05ead0027c88a346887d97012118f1feefbdef",
+      "bytes": 19358,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setunity.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setunity.png",
+      "sha256": "b800c49afe73a19d243f805d25a4d62ba81e6944180616fd747587872d890090",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setrage.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_rage.png",
+      "sha256": "c3c34163aec7320eb922ecfa843c4f35416378d65285489d65e5b79c1305d1e2",
+      "bytes": 19422,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setrage.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setrage.png",
+      "sha256": "263b01925ed73a7b2a644d33aff13af2db46d6c1721cf1ddb2ec443d9722717c",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setimmunity.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_immune.png",
+      "sha256": "a6e476d8f03a753f133cec1e670181cb30e33d0b8b8a7f76b7499acc9ada84ba",
+      "bytes": 17899,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setimmunity.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setimmunity.png",
+      "sha256": "e6d24f7eb4304e370f8da180e3203495858d3b8c5ec805b6f9f156a2aadb0717",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setpenetration.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_penetrate.png",
+      "sha256": "2b96317873804b1ca5643ae32ef3764346c624b9c3f32b6f9ace2665e99c50c5",
+      "bytes": 18985,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setpenetration.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setpenetration.png",
+      "sha256": "8ea7266314cc69d3b1dababdb55b2a72ab911a775b9337852d1e732946a09f05",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setrevenge.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_revenge.png",
+      "sha256": "ac44e1a2f6d20b9d220af399d1d28600204f5c1788d9fe9c5b1e479aaba00f85",
+      "bytes": 20194,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setrevenge.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setrevenge.png",
+      "sha256": "5b254556682db3582af02a6091d1766fbe73318bab6d326a94d89caf5463ec08",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setinjury.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_scar.png",
+      "sha256": "6007c61159e03c6ce41970d3301c1bba420d7ec46bd837f134b1958badfd3f13",
+      "bytes": 18407,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setinjury.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setinjury.png",
+      "sha256": "865b4e0162d319a8e4021570a055a73387385a796171f47805e5eab8f92d77a3",
+      "bytes": 5808,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setprotection.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_shield.png",
+      "sha256": "ad0cbdbbe898fa46e0e51666a3425f4a4057b65721e6a07798bcea21ca9e6769",
+      "bytes": 20340,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setprotection.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setprotection.png",
+      "sha256": "812ae832e2e5e8c9bb45b518ab83799468631f7063a89b554653bb605cef7d21",
+      "bytes": 2345,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/settorrent.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_torrent.png",
+      "sha256": "c3076becaa2a193f27d3fe9bd8525a6299428cbd9288d7c4fafbdfcb15b66e42",
+      "bytes": 22043,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/settorrent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/settorrent.png",
+      "sha256": "3414d48a37871faba5c22d7ac44e07c03950914ffe3bccb0be1724cdb82fa3f8",
+      "bytes": 2375,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setreversal.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_revenant.png",
+      "sha256": "d41ccc9444bed9d02cdcec22c5e62e017b2ea71750e8588aa4a1136d9c5b5112",
+      "bytes": 24167,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setreversal.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setreversal.png",
+      "sha256": "34b0c2c9d46d14613dd9dbb72538976f96ce2dc90e9235a6e2d8a621a1d4d51c",
+      "bytes": 2363,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setriposte.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_riposte.png",
+      "sha256": "e285712052d0440666d66c5fcf35793916063952a90bb0f3f27fdb313e026745",
+      "bytes": 23243,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setriposte.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setriposte.png",
+      "sha256": "56163cce905fcebacd4b8445ffb19eea40737e3c000677d1dee87c1ce586ecd3",
+      "bytes": 2368,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setwarfare.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_opener.png",
+      "sha256": "1211e907fcd12801f319543b9c61912f516801c5c4b44b80cb74d5a976c1baa4",
+      "bytes": 21603,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setwarfare.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setwarfare.png",
+      "sha256": "71f68b966f9962646de3436f988ea4de6d623c0f8f75dc84bb6dcd4f2a820e00",
+      "bytes": 2341,
+      "dimensions": [
+        43,
+        44
+      ]
+    },
+    "/assets/sets/setpursuit.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_chase.png",
+      "sha256": "464eb9c61e9817693fd0a643cbc0d0291bbd29482fef08d53fddb5aca5e2779c",
+      "bytes": 22974,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setpursuit.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setpursuit.png",
+      "sha256": "1a6972b56ca4d9332e4953a72ad18c649550a8076e960b9d99373adf74508835",
+      "bytes": 2382,
+      "dimensions": [
+        43,
+        44
+      ]
+    },
+    "/assets/sets/setweakening.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_weak.png",
+      "sha256": "03e177bdf38c7e44fadd4b2b6b72107c6d44c5d08f586b42ab85e44a44f1c6c2",
+      "bytes": 33383,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setweakening.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setweakening.png",
+      "sha256": "4f7ef6fc685dc2d677990c5c6f5c9a3a8dc2fd3f061287d9a74d8d83ebc48bd7",
+      "bytes": 4425,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/sets/setfervor.png": {
+      "source_url": "https://static-pubcomm.onstove.com/event/live/epic7/guide/wearingStatus/images/sets/set_might.png",
+      "sha256": "f2a80f5dc2425429b7f8fe0117ee7172d1e30fbe7c48cfcb3eba6ae76a28b538",
+      "bytes": 26167,
+      "dimensions": [
+        113,
+        119
+      ]
+    },
+    "/assets/ocr_sets/setfervor.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/setfervor.png",
+      "sha256": "f918daddfec1923650f3be5bfd5079a2cf20bc723c3b69e2f903dac07e5b6dac",
+      "bytes": 2214,
+      "dimensions": [
+        44,
+        44
+      ]
+    },
+    "/assets/slots/gearweapon.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/gearweapon.png",
+      "sha256": "455f4ab5e75251caafc232f67e114411238023fd6e520b5065352b4c232731ca",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/slots/gearhelmet.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/gearhelmet.png",
+      "sha256": "740fff8b6bb0f3cc12a9a6f1813e4a9f69f6e674e0acdb570df93dae272eac9f",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/slots/geararmor.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/geararmor.png",
+      "sha256": "1949c8b7426590634fe38b8cfd412ddd86bd5e2f9cc0fe0b5602e5d2c3e93911",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/slots/gearnecklace.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/gearnecklace.png",
+      "sha256": "1849fe9d536ee8fda61ed8708ed556dc69530dc9968399aabae13014fb597d5a",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/slots/gearring.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/gearring.png",
+      "sha256": "91d3e48e1537ffd8ca61883ca4c9a1f464ff40872c40f41cb784d43c6d18fbf9",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/slots/gearboots.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/gearboots.png",
+      "sha256": "73e144889877dfbb462a385c4c251faeb973d111c8eee1a87bb8af0037ce7168",
+      "bytes": 3267,
+      "dimensions": [
+        33,
+        33
+      ]
+    },
+    "/assets/stats/statatk.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statatk_dt.png",
+      "sha256": "459fbffc0cacdb62349d76c331e02c858ec5534fadd9e590b08b347f3d2f6a13",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statatk.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statatkdark.png",
+      "sha256": "2acb1ee137b8877288be2b3e63c47b75b0e65f6e1cef0ec1549c089b01cc7b63",
+      "bytes": 6773,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statatkpercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statatkpercent_dt.png",
+      "sha256": "48c4429081e839947b1e6880548134f136a6236b0102cbdeac1f42471d5e16bd",
+      "bytes": 4577,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statatkpercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statatkpercentdark.png",
+      "sha256": "e4f7c15f0bb6f1e3d12ff89f635002176c650cf32bcf81644a46cc59818d5fe3",
+      "bytes": 13290,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statdef.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statdef_dt.png",
+      "sha256": "2f3280fa61a304efa21b4fda4a013a9ca17060bd1628831ce6501f187824dbae",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statdef.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statdefdark.png",
+      "sha256": "16260fa7063c5b9e06393a332b8e96f13d72a68288aac96a77b7527524acbf20",
+      "bytes": 8094,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statdefpercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statdefpercent_dt.png",
+      "sha256": "54dddfc13218204f00ad08e7e4cbb19fe1958f3c8b29300000eb2da9212d7128",
+      "bytes": 5242,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statdefpercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statdefpercentdark.png",
+      "sha256": "89fb42c9edda86529e380b1f4d7abb5f05dbf6d09bd936c052623d663765f2ee",
+      "bytes": 13339,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/stathp.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stathp_dt.png",
+      "sha256": "889dfba352315a48cacfb79d9fc2cfb4f37d48fd082ded77b2d7e809b38f7a0f",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/stathp.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stathpdark.png",
+      "sha256": "0e4ff235a375f74181cd8ec07c1a012ce317bce10866d8d44df20b49e9dd8bd5",
+      "bytes": 5049,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/stathppercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stathppercent_dt.png",
+      "sha256": "1b42d7cbd7d56f5252c4a44aaa34729b36c8179a36407ef6d42119c32df57e9b",
+      "bytes": 4497,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/stathppercent.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stathppercentdark.png",
+      "sha256": "bf9ed10d363ba0cbf8c90fa87283ce5339cc02ff64d3b79f6678d5e9095863b1",
+      "bytes": 11143,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statspd.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statspd_dt.png",
+      "sha256": "bb0936d953b01c0645718f73f8bcdec2d27e959ee79bf442e176a7dc4fd7d04e",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statspd.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statspddark.png",
+      "sha256": "b1bb85e8319c3dbf67d479984d5962348e7fbc8756048b4a66424c317d8acdb9",
+      "bytes": 6303,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statcr.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statcr_dt.png",
+      "sha256": "8f1151553355dede17efe7ec8f31abb1f661b4e7df0402bf2ce03abd50f105ac",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statcr.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statcrdark.png",
+      "sha256": "90942a37f7a15362ff23e7e86a68b5dd587fd3f1d57c44c56f629434b11354c6",
+      "bytes": 9699,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statcd.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statcd_dt.png",
+      "sha256": "544421812ad422017579eb39f118a251d36a0725e7a65eda2a6aa424812699b1",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statcd.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statcddark.png",
+      "sha256": "bff9c8b06d84c3284e2ce655e7380be49a01662b3221b93ccf4e729c6b8b66ca",
+      "bytes": 8361,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/stateff.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stateff_dt.png",
+      "sha256": "4c2a0174763e6788400c60137241a0aca0c96a2864f2bc4696485e87ab671c4a",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/stateff.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/stateffdark.png",
+      "sha256": "70eaba0bc0af691a9358f6a9698c8186250b98b9298cabe92e2522efb8e456a5",
+      "bytes": 11837,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats/statres.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statres_dt.png",
+      "sha256": "2ed6d260e7c1c6fc370aa3772a75d528dd635c05e70cada0e261a353d551d9a1",
+      "bytes": 30000,
+      "dimensions": [
+        100,
+        100
+      ]
+    },
+    "/assets/stats_on_light/statres.png": {
+      "source_url": "https://raw.githubusercontent.com/fribbels/Fribbels-Epic-7-Optimizer/4e2f6a04041ee20dcc2b534be6ff19d3d4876065/app/assets/statresdark.png",
+      "sha256": "e6091accf2884228c570bb0e76fd5f5c0f3ed5c66e760b01656bc21e2badba34",
+      "bytes": 9012,
+      "dimensions": [
+        100,
+        100
+      ]
+    }
+  }
+}
