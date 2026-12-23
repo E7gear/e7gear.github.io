@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "https://github.com/orioncactus/pretendard",
+    "release": "v1.3.9",
+    "commit": "5c41199ea0024a9e0b2cb31735265056e5472d76",
+    "license": "SIL Open Font License 1.1",
+    "license_file": "LICENSE.txt"
+  },
+  "family": "Pretendard Variable",
+  "weight_range": [
+    45,
+    920
+  ],
+  "files": {
+    "PretendardVariable.woff2": {
+      "source_url": "https://raw.githubusercontent.com/orioncactus/pretendard/5c41199ea0024a9e0b2cb31735265056e5472d76/packages/pretendard/dist/web/variable/woff2/PretendardVariable.woff2",
+      "bytes": 2057688,
+      "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+    },
+    "LICENSE.txt": {
+      "source_url": "https://raw.githubusercontent.com/orioncactus/pretendard/5c41199ea0024a9e0b2cb31735265056e5472d76/LICENSE",
+      "bytes": 4418,
+      "sha256": "d31ddd9f2bed32fd7e302a205cf2380ba0de6529152d239ef99cfb6f261bfc04"
+    }
+  }
+}

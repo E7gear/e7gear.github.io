@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "icons": {
+    "menu": "/assets/ui/menu.svg",
+    "settings": "/assets/ui/settings.svg",
+    "x": "/assets/ui/x.svg",
+    "arrow-right": "/assets/ui/arrow-right.svg",
+    "arrow-up": "/assets/ui/arrow-up.svg",
+    "upload": "/assets/ui/upload.svg",
+    "image": "/assets/ui/image.svg",
+    "clipboard": "/assets/ui/clipboard.svg",
+    "monitor": "/assets/ui/monitor.svg",
+    "check": "/assets/ui/check.svg",
+    "check-circle": "/assets/ui/check-circle.svg",
+    "chevron-down": "/assets/ui/chevron-down.svg",
+    "info": "/assets/ui/info.svg",
+    "alert-triangle": "/assets/ui/alert-triangle.svg",
+    "download": "/assets/ui/download.svg",
+    "save": "/assets/ui/save.svg",
+    "refresh-cw": "/assets/ui/refresh-cw.svg",
+    "stop-circle": "/assets/ui/stop-circle.svg",
+    "camera": "/assets/ui/camera.svg",
+    "clock": "/assets/ui/clock.svg",
+    "arrow-down": "/assets/ui/arrow-down.svg",
+    "alert-circle": "/assets/ui/alert-circle.svg",
+    "trending-up": "/assets/ui/trending-up.svg"
+  },
+  "files": {
+    "/assets/ui/menu.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/menu.svg",
+      "sha256": "896faf98953d6732f4286114a14401a0c881674d0d6f41d8253db24193ac51a5",
+      "bytes": 299
+    },
+    "/assets/ui/settings.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/settings.svg",
+      "sha256": "8fe83a7900335105bedd742225ac0d96454a96670a186774532df41414c9cfbb",
+      "bytes": 964
+    },
+    "/assets/ui/x.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/x.svg",
+      "sha256": "9d855cf8aab176e80a0448bee43c56338d28c59ec91637ce034cced006e282a2",
+      "bytes": 261
+    },
+    "/assets/ui/arrow-right.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/arrow-right.svg",
+      "sha256": "f341a7b2b0f0ce280c2ff80ba7b4519323e2503d66575443ffe07c8f0a87123d",
+      "bytes": 262
+    },
+    "/assets/ui/arrow-up.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/arrow-up.svg",
+      "sha256": "ffc1c4db4af402a55a4f3796b0f3c60f69ffde81975730c5f926396ea6ff9274",
+      "bytes": 261
+    },
+    "/assets/ui/upload.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/upload.svg",
+      "sha256": "064372f5e25f78f8187888761abd8c61fa6e6620ee68adc9871416363d1ff983",
+      "bytes": 312
+    },
+    "/assets/ui/image.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/image.svg",
+      "sha256": "89eef0760a6c98898c331e0e489f59f1b2a1199367326b2367ceb0963b1492ad",
+      "bytes": 315
+    },
+    "/assets/ui/clipboard.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/clipboard.svg",
+      "sha256": "eddf9e18f1c24b3c7830b2a1d726c512e4de86cc3481c5277feeb3084de2e755",
+      "bytes": 325
+    },
+    "/assets/ui/monitor.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/monitor.svg",
+      "sha256": "090983067d10480735aff75a22dd85314ca97cc266e6ca70db6d6676863acaac",
+      "bytes": 320
+    },
+    "/assets/ui/check.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/check.svg",
+      "sha256": "1df722c1758fb0cb4868c38eb038fecf64c3717fe09ceaeb43783b70d027a1c4",
+      "bytes": 222
+    },
+    "/assets/ui/check-circle.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/check-circle.svg",
+      "sha256": "0954a83db1736bb3e7108a00111ba5fccae9e16c6c711993cbe3c9984dc8aaec",
+      "bytes": 275
+    },
+    "/assets/ui/chevron-down.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/chevron-down.svg",
+      "sha256": "f87ec5c0083b3c327ea98215231e77d642976263c9f2f57f182ef87cf071588e",
+      "bytes": 222
+    },
+    "/assets/ui/info.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/info.svg",
+      "sha256": "75e0cc23431cd121e2e9183937c34ebd3278a4185d643187b4da532aa9714853",
+      "bytes": 298
+    },
+    "/assets/ui/alert-triangle.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/alert-triangle.svg",
+      "sha256": "e39e7c659afaa9e714dfd419cf3a2e0bc732ee31f003eb8a78dd248afc6b2d72",
+      "bytes": 367
+    },
+    "/assets/ui/download.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/download.svg",
+      "sha256": "26e60cb6ec402216b27e2eeac412841b1ef8e6d36e770f85888f55b01c8a37f5",
+      "bytes": 315
+    },
+    "/assets/ui/save.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/save.svg",
+      "sha256": "dd18a10ef788fadb8e504b773c6e52acbefa817ba7ae922d8f931367ea174336",
+      "bytes": 337
+    },
+    "/assets/ui/refresh-cw.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/refresh-cw.svg",
+      "sha256": "919af710371124a9af7bd719ca7cffa725011bb07431ae4345f4499c6d316b73",
+      "bytes": 339
+    },
+    "/assets/ui/stop-circle.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/stop-circle.svg",
+      "sha256": "f9cf5ceb45839346d06124bb120b6d767f8ee70c2125f583a9d0149d2ac9adec",
+      "bytes": 259
+    },
+    "/assets/ui/camera.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/camera.svg",
+      "sha256": "f969592e01193efeed652846132585aa38ed6717d3dbc518466c4d811267fe7e",
+      "bytes": 311
+    },
+    "/assets/ui/clock.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/clock.svg",
+      "sha256": "1c9bbf4c26cdb34f1eea393f6b151c2d962b7c252ce451ae58ae83621aeebcfc",
+      "bytes": 256
+    },
+    "/assets/ui/arrow-down.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/arrow-down.svg",
+      "sha256": "3f29863763fc54959505027b57a36bb97925b3329fc38642ba9a51b4780894e3",
+      "bytes": 262
+    },
+    "/assets/ui/alert-circle.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/alert-circle.svg",
+      "sha256": "e47498ca4bedaef470e42a6a70cbac15373869853a82f38642998887edf6cfc6",
+      "bytes": 299
+    },
+    "/assets/ui/trending-up.svg": {
+      "source_url": "https://raw.githubusercontent.com/feathericons/feather/1b002399e8758fb2bccea4d07312dc9e0f43dcb8/icons/trending-up.svg",
+      "sha256": "5f33acefa1f16a1b0057b4bfc88300d5717170947624edb0f17a59edd073c000",
+      "bytes": 272
+    }
+  },
+  "source": {
+    "repository": "https://github.com/feathericons/feather",
+    "release": "v4.29.2",
+    "commit": "1b002399e8758fb2bccea4d07312dc9e0f43dcb8",
+    "license": "MIT",
+    "license_file": "LICENSE.txt",
+    "notes": "Original SVGs bundled unchanged. No runtime network dependency."
+  }
+}
